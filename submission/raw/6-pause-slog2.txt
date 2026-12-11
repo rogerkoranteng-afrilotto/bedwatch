@@ -1,0 +1,16 @@
+16:47:28.597  bedwatch*     0  Ward 4 east: 4 beds on /dev/name/local/bedwatch-callmux
+16:47:29.015      slog*   100  gltrace_context_init: failed name attach: 13
+16:47:30.749  bedwatch      0  bed 3 eye up (pid 12603431, camera unit 4)
+16:47:30.801  bedwatch      0  bed 1 eye up (pid 12599336, camera unit 2)
+16:47:30.824  bedwatch      0  bed 2 eye up (pid 12599337, camera unit 3)
+16:47:30.892  bedwatch      0  bed 4 eye up (pid 12603434, camera unit 5)
+16:47:32.531  bedwatch      0  bed 3 -> GETTING OUT
+16:47:33.961  bedwatch      0  bed 1 -> GETTING OUT
+16:47:36.451  bedwatch      0  bed 3 -> OUT OF BED
+16:47:40.351  bedwatch      0  bed 3 -> ON THE FLOOR
+16:47:42.013  bedwatch      0  bed 1 -> OUT OF BED
+16:47:51.441  bedwatch*     0  test hook: key 'p' on bed 1
+16:47:51.441  bedwatch      0  bed 1 paused for care, re-arms by itself in 1 min
+16:47:51.441  bedwatch      0  bed 1 -> settled
+16:48:51.445  bedwatch      0  bed 1 re-armed: pause ran out, nobody pressed anything, calls OUT OF BED now
+16:48:51.445  bedwatch      0  bed 1 -> OUT OF BED
