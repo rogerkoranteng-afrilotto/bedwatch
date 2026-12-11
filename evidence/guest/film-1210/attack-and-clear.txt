@@ -1,0 +1,34 @@
+11:37:55 start; bed 2 eye pid 11489317; waiting for the login's hog
+11:38:02 hog running: pid 23744563, uid 1000
+bed  1  CLOSED  OUT OF BED       763 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     765 s
+bed  4  open    settled          
+11:38:06 SIGSTOP bed 2 eye (hog still running: pid 23744563)
+11:38:07 after 9x100 ms: bed  2  CLOSED  MONITOR SILENT   0 s
+11:38:07 bed 2's contact line /dev/bw-contacts/2 = 1
+11:38:07 end of root side; hog still running: 23744563
+bed  1  CLOSED  OUT OF BED       769 s
+bed  2  CLOSED  MONITOR SILENT   0 s
+bed  3  CLOSED  ON THE FLOOR     770 s
+bed  4  open    settled          
+Dec 10 11:25:08.951            bw_callmux.11489314             bedwatch      0  bed 4 eye up (pid 11489319, camera unit 5)
+Dec 10 11:25:09.064               bw_eye3.11489318             bedwatch      0  sealed (pid 11489318): no storage writes from here on
+Dec 10 11:25:09.064            bw_callmux.11489314             bedwatch      0  bed 3 eye up (pid 11489318, camera unit 4)
+Dec 10 11:25:09.071               bw_eye1.11489315             bedwatch      0  sealed (pid 11489315): no storage writes from here on
+Dec 10 11:25:09.071            bw_callmux.11489314             bedwatch      0  bed 1 eye up (pid 11489315, camera unit 2)
+Dec 10 11:38:07.365            bw_callmux.11489314             bedwatch      0  bed 2 silent for 1000 ms
+total 8006
+-rw-r--r--  1 root root 4096122 2026-12-10 11:39 board-after-clear.bmp
+-rw-r--r--  1 root root       0 2026-12-10 11:39 board.out
+-rw-r--r--  1 root root    2633 2026-12-10 11:39 slog2.txt
+-rw-r--r--  1 root root     228 2026-12-10 11:39 status-after.txt
+-rw-r--r--  1 root root     232 2026-12-10 11:38 status-before.txt
+Dec 10 11:29:07.159            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:35:35.904              bw_board.21901360             bedwatch*     0  test hook: Clear call on bed 2
+Dec 10 11:38:07.365            bw_callmux.11489314             bedwatch      0  bed 2 silent for 1000 ms
+Dec 10 11:38:07.365            bw_callmux.11489314             bedwatch      0  bed 2 -> MONITOR SILENT
+Dec 10 11:38:22.272            bw_callmux.11489314             bedwatch      0  bed 2 eye up (pid 24662053, camera unit 3)
+Dec 10 11:39:02.361           bw_board.25112624..0                 slog*   100  gltrace_context_init: failed name attach: 13
+Dec 10 11:39:02.706              bw_board.25112624             bedwatch*     0  test hook: Clear call on bed 2
+Dec 10 11:39:02.733            bw_callmux.11489314             bedwatch      0  bed 2 -> settled

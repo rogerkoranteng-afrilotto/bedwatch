@@ -1,0 +1,17 @@
+bed 2 eye pid 12599337
+Thu Dec 10 16:52:29 UTC 2026
+bed  2  CLOSED  MONITOR SILENT   0 s
+1
+
+16:52:29.679       low      0  slm: [DEATH] Component 'bw-eye2'
+16:52:29.679      high*     0  slm: Component 'bw-eye2' (pid 12599337) terminated by uncaught signal 9
+16:52:29.723       low      0  slm: [STOP] Component 'bw-eye2'
+16:52:29.723       low      0  slm: [START] Component 'bw-eye2'
+16:52:33.466  bedwatch      0  bed 2 watching camera unit 3
+16:52:33.466  bedwatch      0  bed 2 eye up (pid 14827561, camera unit 3)
+Thu Dec 10 16:52:50 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       239 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     310 s
+bed  4  open    settled          

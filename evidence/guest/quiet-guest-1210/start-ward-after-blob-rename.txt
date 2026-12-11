@@ -1,0 +1,22 @@
+bedwatch-qsti.slm.xml
+sensor_bedwatch.conf
+thresholds.conf
+vault.img
+ward-policy.bin
+ward.conf
+policy pushed
+ward started
+      1 bw_callmux_t
+      1 bw_contacts_t
+      4 bw_eye_sealed_t
+      2 bw_ham_t
+      1 bw_nursecall_t
+      1 bw_slm_t
+[bw_eye_t: write vault] rc=0 
+[bw_eye_sealed_t: write vault] rc=1 sh: line 1: /data/bedwatch/vault/incoming/from-sealed: Operation not permitted
+[bw_eye_sealed_t: read vault] rc=1 cat: /data/bedwatch/vault/README: Operation not permitted
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       31 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     32 s
+bed  4  open    settled          

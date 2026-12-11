@@ -1,0 +1,34 @@
+## 2026-12-10T05:57:10Z aarch64le control toolchain=cmake/qnx-aarch64le.cmake
+-- bedwatch: building the QNX control processes for aarch64
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: ~/ward-vm/clone-1210/build-qnx-aarch64le-control
+[  8%] Building CXX object CMakeFiles/bw_core.dir/src/core/protocol.cpp.o
+[  8%] Building CXX object CMakeFiles/bw_core.dir/src/core/posture.cpp.o
+[ 13%] Building CXX object CMakeFiles/bw_core.dir/src/core/callmux.cpp.o
+[ 17%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_bank.cpp.o
+[ 21%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_driver.cpp.o
+[ 26%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_pump.cpp.o
+[ 30%] Building CXX object CMakeFiles/bw_core.dir/src/core/config.cpp.o
+[ 34%] Building CXX object CMakeFiles/bw_core.dir/src/core/clock.cpp.o
+[ 39%] Linking CXX static library libbw_core.a
+[ 39%] Built target bw_core
+[ 43%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/trace.cpp.o
+[ 47%] Building CXX object CMakeFiles/bw-eval.dir/tools/eval_main.cpp.o
+[ 52%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/ipc_qnx.cpp.o
+[ 56%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/rt.cpp.o
+[ 60%] Linking CXX static library libbw_platform.a
+[ 60%] Built target bw_platform
+[ 65%] Building CXX object CMakeFiles/bw-callmux.dir/src/qnx/callmux_qnx.cpp.o
+[ 69%] Linking CXX executable bw-callmux
+[ 69%] Built target bw-callmux
+[ 73%] Building CXX object CMakeFiles/bw-nursecall.dir/src/qnx/nursecall_resmgr.cpp.o
+[ 78%] Linking CXX executable bw-eval
+[ 78%] Built target bw-eval
+[ 82%] Building CXX object CMakeFiles/bw-board.dir/src/board/board_main.cpp.o
+[ 86%] Linking CXX executable bw-nursecall
+[ 86%] Built target bw-nursecall
+[ 91%] Building CXX object CMakeFiles/bw-board.dir/src/board/draw.cpp.o
+[ 95%] Building CXX object CMakeFiles/bw-board.dir/src/board/font.cpp.o
+[100%] Linking CXX executable bw-board
+[100%] Built target bw-board

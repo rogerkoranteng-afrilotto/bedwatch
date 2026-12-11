@@ -1,0 +1,15 @@
+Nov 13 23:54:23.998          bw_nursecall.12689450             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 13 23:54:23.998            bw_callmux.12689459             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 13 23:54:23.999          bw_nursecall.12689450             bedwatch      0  controller back: fail-safe cleared
+Nov 13 23:54:24.015            bw_callmux.12689459             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 13 23:54:24.015            bw_callmux.12689459             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 13 23:54:24.015            bw_callmux.12689459             bedwatch      0  relay answering: every contact follows the board again
+Nov 13 23:54:24.021                   slm.12673072                 high      0  slm: Component 'bw-eye2' (pid 16703525) terminated by uncaught signal 9
+Nov 13 23:54:24.027                   slm.12673072                 high      0  slm: Component 'bw-eye1' (pid 12693557) terminated by uncaught signal 9
+Nov 13 23:54:24.030                   slm.12673072                 high      0  slm: Component 'bw-eye4' (pid 12693561) terminated by uncaught signal 9
+Nov 13 23:54:24.068                   slm.12673072                 high      0  slm: Component 'bw-eye3' (pid 12693559) terminated by uncaught signal 9
+Nov 13 23:54:25.101            bw_callmux.12689459             bedwatch      0  bed 2 eye up (pid 17109019, camera unit 3)
+Nov 13 23:54:25.167            bw_callmux.12689459             bedwatch      0  bed 2 -> settled
+Nov 13 23:54:25.261            bw_callmux.12689459             bedwatch      0  bed 1 eye up (pid 17113117, camera unit 2)
+Nov 13 23:54:25.262            bw_callmux.12689459             bedwatch      0  bed 3 eye up (pid 17121313, camera unit 4)
+Nov 13 23:54:25.262            bw_callmux.12689459             bedwatch      0  bed 4 eye up (pid 17117216, camera unit 5)

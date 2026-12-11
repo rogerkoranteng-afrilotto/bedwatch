@@ -1,0 +1,7 @@
+1000
+     pid tid name                         prio STATE          Blocked                     
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       58 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     46 s
+bed  4  open    settled          

@@ -1,0 +1,46 @@
+{
+  "label": "QNX 8.0 quick-start image, QEMU x86_64 KVM 4 vCPU, 4 eyes (12f), CPU hog with 4 threads at 20r (above the eyes) for 17 s inside a 20 s trace, tracelogger 40r",
+  "source": "tracelogger",
+  "frame_to_pose_done": {
+    "n": 88,
+    "median_ms": 13.85,
+    "p95_ms": 94.43,
+    "p99_ms": 111.12,
+    "max_ms": 112.91
+  },
+  "capture_to_aggregator": {
+    "n": 88,
+    "median_ms": 13.88,
+    "p95_ms": 94.45,
+    "p99_ms": 111.14,
+    "max_ms": 112.92
+  },
+  "capture_to_contact_closed": null,
+  "message_pass": {
+    "n": 88,
+    "median_ms": 0.01,
+    "p95_ms": 0.02,
+    "p99_ms": 0.02,
+    "max_ms": 0.04
+  },
+  "command_to_contact": null,
+  "report_gap": {
+    "n": 87,
+    "median_ms": 63.03,
+    "p95_ms": 501.22,
+    "p99_ms": 18393.24,
+    "max_ms": 18675.31
+  },
+  "deadline_after_last_report": {
+    "n": 72,
+    "median_ms": 9509.08,
+    "p95_ms": 17016.69,
+    "p99_ms": 18017.67,
+    "max_ms": 18017.69
+  },
+  "trace_check": {
+    "sent": 91,
+    "received": 91,
+    "sent_but_not_received": 0
+  }
+}

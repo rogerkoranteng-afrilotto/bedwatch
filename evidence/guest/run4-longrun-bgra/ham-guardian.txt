@@ -1,0 +1,25 @@
+Sat Nov 14 18:31:46 UTC 2026
+     pid name                                                                             prio    ppid 
+  929829 data/bedwatch/bin/ham                                                             10r  917539 
+  929829 data/bedwatch/bin/ham                                                             10r  917539 
+  929829 data/bedwatch/bin/ham                                                            253r  917539 
+  929829 data/bedwatch/bin/ham                                                            253r  917539 
+  929829 data/bedwatch/bin/ham                                                             10r  917539 
+  929829 data/bedwatch/bin/ham                                                             10r  917539 
+  929829 data/bedwatch/bin/ham                                                             10r  917539 
+  929829 data/bedwatch/bin/ham                                                             12r  917539 
+  933926 data/bedwatch/bin/ham                                                             10r  929829 
+     pid Arguments
+  929829 /data/bedwatch/bin/ham -G 521 
+  933926 /data/bedwatch/bin/ham -g 
+Ham Pid            : 929829
+Guardian Pid       : 933926
+Ham Start Time     : 2026/11/14 18:31:22:379149769
+Ham Failures       : 0
+Guardian Failures  : 0
+Num Entities       : 4
+Num Conditions     : 4
+Num Actions        : 4
+Num Fail Actions   : 0
+Current Verbosity  : 0
+HeartBeat Handling : active

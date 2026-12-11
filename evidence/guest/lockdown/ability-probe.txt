@@ -1,0 +1,4 @@
+plain-ok
+ability-ok
+sh: line 1: /usr/bin/pidin: Operation not permitted
+sh: line 1: /usr/bin/tail: Operation not permitted

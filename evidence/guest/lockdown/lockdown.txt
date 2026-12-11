@@ -1,0 +1,41 @@
+     pid Arguments
+       1 procnto-smp-instr -mr -d 022 -u 066 -F 2000 -P 20 
+drwxr-xr-x  28 root root 4096 2026-11-14 19:34 /data/bedwatch
+drwxr-xr-x   2 root root 4096 2026-11-14 18:17 /data/bedwatch/bin
+drwxr-xr-x   2 root root 4096 2026-11-13 23:07 /data/bedwatch/etc
+drwxr-xr-x   2 root root 4096 2026-11-14 19:34 /data/bedwatch/log
+drwxr-xr-x   2 root root 4096 2026-11-13 19:55 /data/bedwatch/models
+/data/bedwatch/bin:
+total 12110
+-rwxr-xr-x  1 root root 2184168 2026-11-14 19:16 bw-board
+-rwxr-xr-x  1 root root 2129920 2026-11-14 19:16 bw-callmux
+-rwxr-xr-x  1 root root   14008 2026-11-14 18:17 bw-camdump
+-rwxr-xr-x  1 root root 1191544 2026-11-13 23:58 bw-eye
+-rwxr-xr-x  1 root root     594 2026-11-13 23:01 bw-ham
+-rwxr-xr-x  1 root root    9464 2026-11-13 23:41 bw-hog
+-rwxr-xr-x  1 root root  500904 2026-11-13 23:58 bw-nursecall
+-rwxr-xr-x  1 root root  116056 2026-11-13 19:55 ham
+-rwxr-xr-x  1 root root    9488 2026-11-13 22:58 ham_probe
+-rwxr-xr-x  1 root root   43824 2026-11-13 23:45 secpolmonitor
+
+/data/bedwatch/etc:
+total 4132
+-rw-r--r--  1 root root    6278 2026-11-13 23:56 bedwatch-qsti-secpol.slm.xml
+-rw-r--r--  1 root root    5996 2026-11-14 19:33 bedwatch-qsti.slm.xml
+-rw-r--r--  1 root root    2160 2026-11-13 23:56 secpol-qsti.bin
+-rw-r--r--  1 root root     983 2026-11-13 19:55 sensor_bedwatch.conf
+-rw-r--r--  1 root root     983 2026-11-13 19:55 sensor_qemu.conf
+-rw-r--r--  1 root root     757 2026-11-13 19:55 thresholds.conf
+-rw-r--r--  1 root root 2097152 2026-11-13 23:53 vault.img
+-rw-r--r--  1 root root     749 2026-11-13 19:55 ward.conf
+
+/data/bedwatch/log:
+total 2
+-rw-r--r--  1 root root   0 2026-11-14 19:34 bw-callmux.log
+-rw-r--r--  1 1202 root   0 2026-11-14 19:34 bw-eye1.log
+-rw-r--r--  1 1202 root   0 2026-11-14 19:34 bw-eye2.log
+-rw-r--r--  1 1202 root   0 2026-11-14 19:34 bw-eye3.log
+-rw-r--r--  1 1202 root   0 2026-11-14 19:34 bw-eye4.log
+-rw-r--r--  1 root root   0 2026-11-14 19:34 bw-ham.log
+-rw-r--r--  1 root root   0 2026-11-14 19:34 bw-nursecall.log
+-rw-r--r--  1 root root 764 2026-11-14 19:34 slm.out

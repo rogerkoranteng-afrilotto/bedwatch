@@ -1,0 +1,30 @@
+Nov 13 23:21:06.690           bw_nursecall.3579940             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 13 23:21:06.937                    slm.3571747                  low      0  slm: [DEATH] Component 'bw-eye2'
+Nov 13 23:21:07.076                    slm.3571747                  low      0  slm: [DEATH] Component 'bw-eye3'
+Nov 13 23:21:07.342                    slm.3571747                  low      0  slm: [DEATH] Component 'bw-eye4'
+Nov 13 23:24:45.567                    slm.9625635                  low      0  slm: Component 'bw-ham': Mark active
+Nov 13 23:24:45.569                    slm.9625635                  low      0  slm: [START] Component 'bw-ham'
+Nov 13 23:24:45.570                    slm.9625635                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Nov 13 23:24:45.620                    slm.9625635                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Nov 13 23:25:11.218                   slm.10051619                  low      0  slm: Component 'bw-ham': Mark active
+Nov 13 23:25:11.219                   slm.10051619                  low      0  slm: [START] Component 'bw-ham'
+Nov 13 23:25:11.221                   slm.10051619                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Nov 13 23:25:11.272                   slm.10051619                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Nov 13 23:25:41.243          bw_nursecall.10059812             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 13 23:25:41.587               bw_eye1.10068008             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:25:41.600               bw_eye3.10068010             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:25:41.635               bw_eye4.10068011             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:25:41.648               bw_eye2.10068009             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:25:52.616          bw_nursecall.10059812             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 13 23:25:56.885                   slm.10051619                  low      0  slm: [DEATH] Component 'bw-eye1'
+Nov 13 23:25:56.885                   slm.10051619                 high*     0  slm: Component 'bw-eye1' (pid 10068008) terminated by uncaught signal 9
+Nov 13 23:26:10.224                   slm.10051619                  low      0  slm: [DEATH] Component 'bw-eye1'
+Nov 13 23:26:10.224                   slm.10051619                 high      0  slm: Component 'bw-eye1' (pid 10706984) terminated by uncaught signal 9
+Nov 13 23:26:19.601            bw_callmux.10068007             bedwatch      0  bed 2 silent for 1000 ms
+Nov 13 23:26:20.126                   slm.10051619                  low      0  slm: [DEATH] Component 'bw-callmux'
+Nov 13 23:26:20.126                   slm.10051619                 high      0  slm: Component 'bw-callmux' (pid 10068007) terminated by uncaught signal 9
+Nov 13 23:26:20.135               bw_eye3.10068010             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:26:20.159               bw_eye1.11087912             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:26:20.235               bw_eye4.10068011             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:26:20.674                   slm.10051619                  low      0  slm: [DEATH] Component 'bw-eye2'
+Nov 13 23:26:20.674                   slm.10051619                 high      0  slm: Component 'bw-eye2' (pid 10068009) terminated by uncaught signal 9

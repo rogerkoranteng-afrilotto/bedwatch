@@ -1,0 +1,11 @@
+     pid tid name                         prio STATE          Blocked                     
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+ 3260456   2 data/bedwatch/bin/bw-eye      22f CONDVAR        (0x20269ce88c)              
+ 3260456   3 data/bedwatch/bin/bw-eye      22f CONDVAR        (0x20277b5b0c)              
+ 3260456   4 data/bedwatch/bin/bw-eye      22r RECEIVE        2                           
+ 3260456   5 data/bedwatch/bin/bw-eye      22f REPLY          245777                      
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       2 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       7 s
+bed  4  open    settled          

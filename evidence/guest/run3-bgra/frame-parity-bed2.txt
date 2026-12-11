@@ -1,0 +1,4 @@
+host frames: 173, target frames: 3
+target frame 0: best host frame 0, differing bytes 0/921600, max diff 0, alpha last (255)
+target frame 1: best host frame 1, differing bytes 0/921600, max diff 0, alpha last (255)
+target frame 2: best host frame 2, differing bytes 0/921600, max diff 0, alpha last (255)

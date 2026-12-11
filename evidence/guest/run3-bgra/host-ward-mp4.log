@@ -1,0 +1,82 @@
+  1495.574 bw-ward       info  started nursecall (pid 73671, start 1)
+  1495.576 bw-nursecall  info  4 contacts, watchdog 500 ms, listening
+  1495.594 bw-ward       info  started callmux (pid 73672, start 1)
+  1495.596 bw-callmux    warn  SCHED_FIFO 50 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1495.596 bw-callmux    info  Ward 4 east: 4 beds, listening
+  1495.615 bw-ward       info  started eye1 (pid 73674, start 1)
+  1495.615 bw-ward       info  started eye2 (pid 73675, start 1)
+  1495.615 bw-ward       info  started eye3 (pid 73676, start 1)
+  1495.615 bw-ward       info  started eye4 (pid 73677, start 1)
+  1495.616 bw-ward       info  started board (pid 73678, start 1)
+  1496.098 bw-eye1       info  models warmed up in 97 ms
+  1496.113 bw-eye4       info  models warmed up in 88 ms
+  1496.149 bw-eye2       info  models warmed up in 123 ms
+  1496.185 bw-eye3       info  models warmed up in 116 ms
+  1496.197 bw-eye4       info  sealed (pid 73677): no storage writes from here on
+  1496.197 bw-eye4       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1496.197 bw-eye4       info  bed 4 watching 04.mp4
+  1496.197 bw-callmux    info  bed 4 eye up (pid 73677, 04.mp4)
+  1496.197 bw-eye4       info  connected to the aggregator
+  1496.214 bw-eye1       info  sealed (pid 73674): no storage writes from here on
+  1496.214 bw-eye1       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1496.214 bw-eye1       info  bed 1 watching 03.mp4
+  1496.214 bw-callmux    info  bed 1 eye up (pid 73674, 03.mp4)
+  1496.214 bw-eye1       info  connected to the aggregator
+  1496.257 bw-eye2       info  sealed (pid 73675): no storage writes from here on
+  1496.257 bw-eye2       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1496.257 bw-eye2       info  bed 2 watching 16.mp4
+  1496.257 bw-callmux    info  bed 2 eye up (pid 73675, 16.mp4)
+  1496.257 bw-eye2       info  connected to the aggregator
+  1496.276 bw-eye3       info  sealed (pid 73676): no storage writes from here on
+  1496.276 bw-eye3       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1496.276 bw-eye3       info  bed 3 watching 18.mp4
+  1496.276 bw-callmux    info  bed 3 eye up (pid 73676, 18.mp4)
+  1496.276 bw-eye3       info  connected to the aggregator
+  1497.986 bw-callmux    info  bed 3 -> GETTING OUT
+  1497.986 bw-nursecall  info  bed 3 contact CLOSED (GETTING OUT)
+  1500.082 bw-callmux    info  bed 1 -> GETTING OUT
+  1500.082 bw-nursecall  info  bed 1 contact CLOSED (GETTING OUT)
+  1500.428 bw-callmux    info  bed 3 -> OUT OF BED
+  1500.428 bw-nursecall  info  bed 3 contact CLOSED (OUT OF BED)
+  1505.462 bw-callmux    info  bed 1 -> settled
+  1505.462 bw-nursecall  info  bed 1 contact open (settled)
+  1506.319 bw-callmux    info  bed 3 -> ON THE FLOOR
+  1506.319 bw-nursecall  info  bed 3 contact CLOSED (ON THE FLOOR)
+  1509.909 bw-eye2       info  end of clip
+  1509.960 bw-ward       warn  eye2 (pid 73675) exited 0
+  1510.161 bw-ward       info  started eye2 (pid 73982, start 2)
+  1510.909 bw-callmux    warn  bed 2 silent for 1000 ms
+  1510.909 bw-callmux    info  bed 2 -> MONITOR SILENT
+  1510.909 bw-nursecall  info  bed 2 contact CLOSED (MONITOR SILENT)
+  1511.064 bw-eye2       info  models warmed up in 181 ms
+  1511.161 bw-eye2       info  sealed (pid 73982): no storage writes from here on
+  1511.161 bw-eye2       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1511.161 bw-eye2       info  bed 2 watching 16.mp4
+  1511.161 bw-callmux    info  bed 2 eye up (pid 73982, 16.mp4)
+  1511.161 bw-eye2       info  connected to the aggregator (bed was armed), setup view restored
+  1511.445 bw-callmux    info  bed 2 -> settled
+  1511.445 bw-nursecall  info  bed 2 contact open (settled)
+  1514.648 bw-callmux    info  bed 1 -> OUT OF BED
+  1514.649 bw-nursecall  info  bed 1 contact CLOSED (OUT OF BED)
+  1515.414 bw-eye3       info  end of clip
+  1515.538 bw-ward       warn  eye3 (pid 73676) exited 0
+  1515.738 bw-ward       info  started eye3 (pid 74082, start 2)
+  1516.885 bw-eye3       info  models warmed up in 294 ms
+  1517.011 bw-eye3       info  sealed (pid 74082): no storage writes from here on
+  1517.011 bw-eye3       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1517.011 bw-eye3       info  bed 3 watching 18.mp4
+  1517.011 bw-callmux    info  bed 3 eye up (pid 74082, 18.mp4)
+  1517.011 bw-eye3       info  connected to the aggregator (bed was armed), setup view restored
+  1519.265 bw-eye1       info  end of clip
+  1519.400 bw-ward       warn  eye1 (pid 73674) exited 0
+  1519.601 bw-ward       info  started eye1 (pid 74155, start 2)
+  1521.029 bw-eye1       info  models warmed up in 451 ms
+  1521.294 bw-eye1       info  sealed (pid 74155): no storage writes from here on
+  1521.295 bw-eye1       warn  SCHED_FIFO 12 refused: Operation not permitted (host run; priorities are enforced on the QNX build)
+  1521.295 bw-eye1       info  bed 1 watching 03.mp4
+  1521.296 bw-callmux    info  bed 1 eye up (pid 74155, 03.mp4)
+  1521.296 bw-eye1       info  connected to the aggregator (bed was armed), setup view restored
+  1525.585 bw-eye3       warn  aggregator went away or refused the report
+  1525.654 bw-eye2       warn  aggregator went away or refused the report
+  1525.661 bw-eye4       warn  aggregator went away or refused the report
+  1525.671 bw-eye1       warn  aggregator went away or refused the report

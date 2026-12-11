@@ -1,0 +1,14 @@
+Nov 13 23:58:45.131            bw_callmux.18620453             bedwatch      0  bed 4 silent for 1000 ms
+Nov 13 23:58:45.131            bw_callmux.18620453             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 13 23:58:45.147            bw_callmux.18620453             bedwatch      0  bed 2 silent for 1000 ms
+Nov 13 23:58:45.147            bw_callmux.18620453             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 13 23:58:52.197                   slm.18599965                 high*     0  slm: Component 'bw-eye3' (pid 18620457) terminated by uncaught signal 9
+Nov 13 23:58:52.200                   slm.18599965                 high      0  slm: Component 'bw-eye1' (pid 18620454) terminated by uncaught signal 9
+Nov 13 23:58:52.200                   slm.18599965                 high      0  slm: Component 'bw-eye4' (pid 18620462) terminated by uncaught signal 9
+Nov 13 23:58:52.200                   slm.18599965                 high      0  slm: Component 'bw-eye2' (pid 18620455) terminated by uncaught signal 9
+Nov 13 23:58:53.410            bw_callmux.18620453             bedwatch      0  bed 4 eye up (pid 18853927, camera unit 5)
+Nov 13 23:58:53.570            bw_callmux.18620453             bedwatch      0  bed 3 eye up (pid 18853920, camera unit 4)
+Nov 13 23:58:53.571            bw_callmux.18620453             bedwatch      0  bed 1 eye up (pid 18853926, camera unit 2)
+Nov 13 23:58:53.571            bw_callmux.18620453             bedwatch      0  bed 2 eye up (pid 18853929, camera unit 3)
+Nov 13 23:58:53.679            bw_callmux.18620453             bedwatch      0  bed 2 -> settled
+Nov 13 23:59:30.999                  sudo.19025966                 slog*     0  <37>Nov 13 23:59:30 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'slog2info | grep -E "23:58:[4-5]|23:59:0" | grep -E "silent|FAIL|controller|terminated|eye up|relay|M

@@ -1,0 +1,34 @@
+{
+  "label": "QNX 8.0 quick-start image, QEMU x86_64 KVM 4 vCPU, 4 eyes on camapi file cameras, no extra load, 20 s",
+  "source": "tracelogger",
+  "frame_to_pose_done": {
+    "n": 786,
+    "median_ms": 21.35,
+    "p95_ms": 120.18,
+    "p99_ms": 132.52,
+    "max_ms": 156.08
+  },
+  "capture_to_aggregator": {
+    "n": 786,
+    "median_ms": 21.37,
+    "p95_ms": 120.21,
+    "p99_ms": 132.54,
+    "max_ms": 156.1
+  },
+  "capture_to_contact_closed": null,
+  "message_pass": {
+    "n": 786,
+    "median_ms": 0.02,
+    "p95_ms": 0.02,
+    "p99_ms": 0.03,
+    "max_ms": 0.09
+  },
+  "command_to_contact": null,
+  "report_gap": {
+    "n": 785,
+    "median_ms": 57.05,
+    "p95_ms": 162.33,
+    "p99_ms": 179.08,
+    "max_ms": 219.27
+  }
+}

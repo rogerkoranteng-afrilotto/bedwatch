@@ -1,0 +1,9 @@
+11:06:13 SIGSTOP bed 4 eye 1687591
+11:06:14 line 4 = 1 after 10x100 ms
+bed  4  CLOSED  MONITOR SILENT   0 s
+Dec 10 11:06:14.361             bw_callmux.1687586             bedwatch      0  bed 4 silent for 1000 ms
+Dec 10 11:06:14.361             bw_callmux.1687586             bedwatch      0  bed 4 -> MONITOR SILENT
+Dec 10 11:06:14.361           bw_nursecall.1683485             bedwatch      0  contact 4 CLOSED
+Dec 10 11:06:14.361            bw_contacts.1892396             bedwatch      0  line 4 -> CLOSED
+Dec 10 11:06:16.528                bw_eye4.3244071             bedwatch      0  bed 4 watching camera unit 5
+Dec 10 11:06:16.529             bw_callmux.1687586             bedwatch      0  bed 4 eye up (pid 3244071, camera unit 5)

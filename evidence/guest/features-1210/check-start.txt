@@ -1,0 +1,11 @@
+      1 bw_board_t
+      1 bw_callmux_t
+      1 bw_contacts_t
+      4 bw_eye_sealed_t
+      2 bw_ham_t
+      1 bw_nursecall_t
+      1 bw_slm_t
+4
+[bw_eye_t: write vault] rc=0 
+[bw_eye_sealed_t: write vault] rc=1 sh: cannot create /data/bedwatch/vault/incoming/from-sealed: Operation not permitted
+[bw_eye_sealed_t: read vault] rc=1 cat: /data/bedwatch/vault/README: Operation not permitted

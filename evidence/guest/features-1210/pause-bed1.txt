@@ -1,0 +1,31 @@
+== status-before.txt
+Thu Dec 10 16:47:44 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       2 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     4 s
+bed  4  open    settled          
+== status-paused.txt
+Thu Dec 10 16:47:53 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  open    settled          
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     13 s
+bed  4  open    settled          
+== status-after.txt
+Thu Dec 10 16:48:57 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       6 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     77 s
+bed  4  open    settled          
+== slog2-paused.txt
+Dec 10 16:47:51.441            bw_callmux.12595237             bedwatch      0  bed 1 paused for care, re-arms by itself in 1 min
+== slog2-after.txt
+Dec 10 16:47:30.801            bw_callmux.12595237             bedwatch      0  bed 1 eye up (pid 12599336, camera unit 2)
+Dec 10 16:47:33.961            bw_callmux.12595237             bedwatch      0  bed 1 -> GETTING OUT
+Dec 10 16:47:42.013            bw_callmux.12595237             bedwatch      0  bed 1 -> OUT OF BED
+Dec 10 16:47:51.441            bw_callmux.12595237             bedwatch      0  bed 1 paused for care, re-arms by itself in 1 min
+Dec 10 16:47:51.441            bw_callmux.12595237             bedwatch      0  bed 1 -> settled
+Dec 10 16:48:51.445            bw_callmux.12595237             bedwatch      0  bed 1 re-armed: pause ran out, nobody pressed anything, calls OUT OF BED now
+Dec 10 16:48:51.445            bw_callmux.12595237             bedwatch      0  bed 1 -> OUT OF BED

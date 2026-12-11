@@ -1,0 +1,20 @@
+Nov 14 18:31:23.367                 bw_eye3.933930             bedwatch*     0  models warmed up in 103 ms
+Nov 14 18:31:23.426                 bw_eye1.933928             bedwatch*     0  models warmed up in 160 ms
+Nov 14 18:31:23.449                 bw_eye4.933931             bedwatch*     0  models warmed up in 184 ms
+Nov 14 18:31:23.451                 bw_eye2.933929             bedwatch*     0  models warmed up in 185 ms
+Nov 14 18:31:23.727              bw_callmux.933927             bedwatch      0  bed 3 eye up (pid 933930, camera unit 4)
+Nov 14 18:31:23.897              bw_callmux.933927             bedwatch      0  bed 2 eye up (pid 933929, camera unit 3)
+Nov 14 18:31:23.934              bw_callmux.933927             bedwatch      0  bed 1 eye up (pid 933928, camera unit 2)
+Nov 14 18:31:23.934              bw_callmux.933927             bedwatch      0  bed 4 eye up (pid 933931, camera unit 5)
+Nov 14 18:31:25.283              bw_callmux.933927             bedwatch      0  bed 3 -> GETTING OUT
+Nov 14 18:31:26.543              bw_callmux.933927             bedwatch      0  bed 1 -> GETTING OUT
+Nov 14 18:31:27.799              bw_callmux.933927             bedwatch      0  bed 3 -> OUT OF BED
+Nov 14 18:31:30.965              bw_callmux.933927             bedwatch      0  bed 3 -> ON THE FLOOR
+Nov 14 18:31:32.297              bw_callmux.933927             bedwatch      0  bed 1 -> OUT OF BED
+Nov 14 18:37:12.595            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:37:13.144              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:37:13.144            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:37:13.286              bw_callmux.933927             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 18:37:13.485              bw_callmux.933927             bedwatch      0  bed 2 -> settled
+Nov 14 18:37:13.533              bw_callmux.933927             bedwatch      0  bed 4 -> settled
+Nov 14 18:42:10.365                   sudo.2396192                 slog*     0  <37>Nov 14 18:42:10 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'slog2info | grep -i "bedwatch" | grep -i "fail-safe\\|controller back\\|MONITOR SILENT\\|-> \\|eye up

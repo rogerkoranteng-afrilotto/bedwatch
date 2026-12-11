@@ -1,0 +1,19 @@
+== Sun Nov 15 03:17:05 PM UTC 2026 BEFORE lockdown fix, as qnxuser over ssh: uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+'root'     uid=0(root) gid=0(root) groups=0(root)
+'qnxuser'  su: Authentication error
+'qnx'      su: Authentication error
+'password' su: Authentication error
+''         su: Authentication error
+
+== Sun Nov 15 03:17:22 PM UTC 2026 AFTER qsti_lockdown.sh (root shadow '*'), as qnxuser: uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+'root'     su: Authentication error
+'qnxuser'  su: Authentication error
+'qnx'      su: Authentication error
+'password' su: Authentication error
+''         su: Authentication error
+sudo -n true:
+sudo: a password is required
+exit=1
+== root by password over ssh (sshpass-free: BatchMode, key withheld):
+exit=255 (no key -> refused)
+== root by key (tools/qemu/vm/rsu.sh id): uid=0(root) gid=0(root) groups=0(root)

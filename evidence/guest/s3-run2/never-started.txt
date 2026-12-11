@@ -1,0 +1,12 @@
+Fri Nov 13 23:27:20 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, waiting for controller (boot grace)
+bed  1  open    settled          
+bed  2  open    settled          
+bed  3  open    settled          
+bed  4  open    settled          
+Fri Nov 13 23:27:26 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, FAIL-SAFE: controller never started, all contacts closed
+bed  1  CLOSED  MONITOR SILENT   1 s
+bed  2  CLOSED  MONITOR SILENT   1 s
+bed  3  CLOSED  MONITOR SILENT   1 s
+bed  4  CLOSED  MONITOR SILENT   1 s

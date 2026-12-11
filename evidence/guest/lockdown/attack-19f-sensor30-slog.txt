@@ -1,0 +1,8 @@
+Nov 14 19:39:02.367         sensor_service.5808150                debug      0  unit 0x4:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 53033c7000, client pointer = 1ca35daab0
+Nov 14 19:39:02.737         sensor_service.5808150                debug      0  unit 0x3:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 5302608000, client pointer = 1ca35d6f80
+Nov 14 19:39:04.843         sensor_service.5808150                debug      0  unit 0x5:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 15.1 fps
+Nov 14 19:39:04.845         sensor_service.5808150                debug      0  unit 0x4:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 15.0 fps
+Nov 14 19:39:04.887         sensor_service.5808150                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 15.1 fps
+Nov 14 19:39:04.937         sensor_service.5808150                debug      0  unit 0x3:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 15.0 fps
+-rwxr-xr-x  1 root root 9464 2026-11-13 23:41 /data/bedwatch/bin/bw-hog
+     pid tid name                         prio STATE          Blocked                     

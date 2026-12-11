@@ -1,0 +1,17 @@
+observer(root) during 19f hog:
+15:39:18 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:19 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:21 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:22 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:24 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:25 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:26 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:26 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:27 nursecall: 4 beds, watchdog 500 ms, controller alive
+15:39:29 nursecall: 4 beds, watchdog 500 ms, controller alive
+slog MONITOR/eye-up during window:
+Nov 15 15:36:34.115             bw_callmux.1855521             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 15 15:36:34.135             bw_callmux.1855521             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 15 15:36:48.364             bw_callmux.1855521             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 15 15:36:48.364             bw_callmux.1855521             bedwatch      0  bed 4 -> MONITOR SILENT
+(none above = none)

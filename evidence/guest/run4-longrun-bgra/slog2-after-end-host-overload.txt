@@ -1,0 +1,155 @@
+Nov 14 18:43:29.735            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:43:29.735            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:29.735            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:29.735            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:29.735            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:29.788              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:29.944              bw_callmux.933927             bedwatch      0  bed 2 silent for 1000 ms
+Nov 14 18:43:29.944              bw_callmux.933927             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  contact 4 open
+Nov 14 18:43:29.944            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:29.988              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:43:31.379              bw_callmux.933927             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 18:43:31.379              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:43:31.379            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:31.419              bw_callmux.933927             bedwatch      0  bed 4 -> settled
+Nov 14 18:43:31.419            bw_nursecall.929828             bedwatch      0  contact 4 open
+Nov 14 18:43:35.864              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:43:35.864            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:35.864              bw_callmux.933927             bedwatch      0  bed 4 -> settled
+Nov 14 18:43:35.864            bw_nursecall.929828             bedwatch      0  contact 4 open
+Nov 14 18:43:36.944              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:37.044              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:43:42.032              bw_callmux.933927             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 18:43:42.032              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:43:42.032            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:42.197              bw_callmux.933927             bedwatch      0  bed 4 -> settled
+Nov 14 18:43:42.197            bw_nursecall.929828             bedwatch      0  contact 4 open
+Nov 14 18:43:43.197              bw_callmux.933927             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 18:43:43.197              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:43:43.197            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:46.555            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:43:46.555            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:46.555            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:46.555            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:46.555            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:46.608            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:43:46.608            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:46.608            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:46.608            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:46.608            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:51.051            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:43:51.051            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:51.051            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:51.051            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:51.051            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:51.052              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:51.346            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:43:51.346            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:51.346            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:51.346            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:51.346            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:51.929              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:43:52.359            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:43:52.359            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:52.359            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:52.359            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:52.359            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:52.671              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:52.671            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:43:52.671            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:52.671            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:52.671            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:52.671            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:52.772              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:43:53.275            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:43:53.275            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:53.275            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:53.275            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:53.275            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:53.371              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:54.054            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:43:54.054            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:43:54.054            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:43:54.054            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:43:54.054            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:43:54.071              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:43:56.511              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:43:57.011              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:01.701            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:20.595            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:44:20.595            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:20.595            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:20.595            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:20.595            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:20.688              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:44:20.796            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:44:20.796            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:20.796            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:20.796            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:20.796            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:20.969              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:44:44.262                bw_eye3.2613277             bedwatch*     0  models warmed up in 804 ms
+Nov 14 18:44:44.262                bw_eye3.2613277             bedwatch      0  [camapi] Connected to slog2
+Nov 14 18:44:44.487                bw_eye4.2687008             bedwatch*     0  models warmed up in 1001 ms
+Nov 14 18:44:44.487                bw_eye4.2687008             bedwatch      0  [camapi] Connected to slog2
+Nov 14 18:44:47.364              bw_callmux.933927             bedwatch      0  bed 1 eye up (pid 2691105, camera unit 2)
+Nov 14 18:44:49.826                bw_eye3.2613277             bedwatch      0  [camapi]camera_stream_thread(498): Timeout waiting for screen stream creation event
+Nov 14 18:44:50.235                bw_eye4.2687008             bedwatch      0  [camapi]camera_stream_thread(498): Timeout waiting for screen stream creation event
+Nov 14 18:44:51.555            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:44:51.555            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:51.555            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:51.555            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:51.555            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:51.594              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:44:51.941            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:44:51.941            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:44:51.941            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:44:51.941            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:44:51.941            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:44:51.998              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:44:52.300                bw_eye3.2613277             bedwatch      0  bed 3 watching camera unit 4
+Nov 14 18:44:52.300              bw_callmux.933927             bedwatch      0  bed 3 eye up (pid 2613277, camera unit 4)
+Nov 14 18:44:52.300                bw_eye3.2613277             bedwatch      0  connected to the aggregator (bed was armed), setup view restored
+Nov 14 18:44:52.585                bw_eye4.2687008             bedwatch      0  bed 4 watching camera unit 5
+Nov 14 18:44:52.585              bw_callmux.933927             bedwatch      0  bed 4 eye up (pid 2687008, camera unit 5)
+Nov 14 18:44:52.585                bw_eye4.2687008             bedwatch      0  connected to the aggregator (bed was armed), setup view restored
+Nov 14 18:44:52.826              bw_callmux.933927             bedwatch      0  bed 2 eye up (pid 2609179, camera unit 3)
+Nov 14 18:45:26.215            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:45:26.215            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:45:26.215            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:45:26.215            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:45:26.215            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:45:26.265              bw_callmux.933927             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 14 18:45:27.599            bw_nursecall.929828             bedwatch      0  controller back: fail-safe cleared
+Nov 14 18:45:27.599            bw_nursecall.929828             bedwatch      0  contact 1 CLOSED
+Nov 14 18:45:27.599            bw_nursecall.929828             bedwatch      0  contact 2 CLOSED
+Nov 14 18:45:27.599            bw_nursecall.929828             bedwatch      0  contact 3 CLOSED
+Nov 14 18:45:27.599            bw_nursecall.929828             bedwatch      0  contact 4 CLOSED
+Nov 14 18:45:27.665              bw_callmux.933927             bedwatch      0  relay answering: every contact follows the board again
+Nov 14 18:45:39.218                bw_eye1.2695201             bedwatch*     0  models warmed up in 189 ms
+Nov 14 18:45:39.218                bw_eye1.2695201             bedwatch      0  [camapi] Connected to slog2
+Nov 14 18:45:41.267                bw_eye1.2695201             bedwatch      0  bed 1 watching camera unit 2
+Nov 14 18:45:41.267              bw_callmux.933927             bedwatch      0  bed 1 eye up (pid 2695201, camera unit 2)
+Nov 14 18:45:41.267                bw_eye1.2695201             bedwatch      0  connected to the aggregator (bed was armed), setup view restored
+Nov 14 18:45:43.296                bw_eye2.2699291             bedwatch*     0  models warmed up in 232 ms
+Nov 14 18:45:43.296                bw_eye2.2699291             bedwatch      0  [camapi] Connected to slog2
+Nov 14 18:45:45.242                bw_eye2.2699291             bedwatch      0  bed 2 watching camera unit 3
+Nov 14 18:45:45.242              bw_callmux.933927             bedwatch      0  bed 2 eye up (pid 2699291, camera unit 3)
+Nov 14 18:45:45.242                bw_eye2.2699291             bedwatch      0  connected to the aggregator (bed was armed), setup view restored
+Nov 14 18:46:15.466                   sudo.2711594                 slog*     0  <37>Nov 14 18:46:15 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin
+Nov 14 18:46:37.867                   sudo.2838573                 slog*     0  <37>Nov 14 18:46:37 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin
+Nov 14 18:46:59.954                   sudo.3014698                 slog*     0  <37>Nov 14 18:46:59 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin

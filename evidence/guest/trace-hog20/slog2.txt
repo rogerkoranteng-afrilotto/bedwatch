@@ -1,0 +1,8 @@
+Nov 13 23:43:17.077                     slm.847907                 high      0  slm: Component 'bw-eye1' (pid 7856160) terminated by uncaught signal 9
+Nov 13 23:43:17.084                     slm.847907                 high      0  slm: Component 'bw-eye2' (pid 7872546) terminated by uncaught signal 9
+Nov 13 23:43:17.084                     slm.847907                 high      0  slm: Component 'bw-eye3' (pid 7860257) terminated by uncaught signal 9
+Nov 13 23:43:17.087                     slm.847907                 high      0  slm: Component 'bw-eye4' (pid 7868445) terminated by uncaught signal 9
+Nov 13 23:43:18.255              bw_callmux.864295             bedwatch      0  bed 2 eye up (pid 8319008, camera unit 3)
+Nov 13 23:43:18.270              bw_callmux.864295             bedwatch      0  bed 1 eye up (pid 8319005, camera unit 2)
+Nov 13 23:43:18.270              bw_callmux.864295             bedwatch      0  bed 4 eye up (pid 8319010, camera unit 5)
+Nov 13 23:43:18.270              bw_callmux.864295             bedwatch      0  bed 3 eye up (pid 8319009, camera unit 4)

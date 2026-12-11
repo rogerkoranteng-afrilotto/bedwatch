@@ -1,0 +1,20 @@
+Nov 14 19:23:07.287             bw_callmux.1212455             bedwatch      0  bed 1 eye up (pid 1212456, camera unit 2)
+Nov 14 19:23:07.345             bw_callmux.1212455             bedwatch      0  bed 4 eye up (pid 1212459, camera unit 5)
+Nov 14 19:23:07.346             bw_callmux.1212455             bedwatch      0  bed 2 eye up (pid 1212457, camera unit 3)
+Nov 14 19:23:08.845             bw_callmux.1212455             bedwatch      0  bed 3 -> GETTING OUT
+Nov 14 19:23:08.845           bw_nursecall.1208354             bedwatch      0  contact 3 CLOSED
+Nov 14 19:23:10.028             bw_callmux.1212455             bedwatch      0  bed 1 -> GETTING OUT
+Nov 14 19:23:10.028           bw_nursecall.1208354             bedwatch      0  contact 1 CLOSED
+Nov 14 19:23:11.480             bw_callmux.1212455             bedwatch      0  bed 3 -> OUT OF BED
+Nov 14 19:23:11.480           bw_nursecall.1208354             bedwatch      0  contact 3 CLOSED
+Nov 14 19:23:14.611             bw_callmux.1212455             bedwatch      0  bed 3 -> ON THE FLOOR
+Nov 14 19:23:14.611           bw_nursecall.1208354             bedwatch      0  contact 3 CLOSED
+Nov 14 19:23:15.658             bw_callmux.1212455             bedwatch      0  bed 1 -> OUT OF BED
+Nov 14 19:23:15.658           bw_nursecall.1208354             bedwatch      0  contact 1 CLOSED
+Nov 14 19:23:27.617             bw_callmux.1212455             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 19:23:27.617             bw_callmux.1212455             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 19:23:27.617           bw_nursecall.1208354             bedwatch      0  contact 4 CLOSED
+Nov 14 19:23:27.630             bw_callmux.1212455             bedwatch      0  bed 2 silent for 1000 ms
+Nov 14 19:23:27.630             bw_callmux.1212455             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 19:23:27.630           bw_nursecall.1208354             bedwatch      0  contact 2 CLOSED
+Nov 14 19:23:35.215                   sudo.1515561                 slog*     0  <37>Nov 14 19:23:35 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'slog2info | grep -E "bw_callmux|bw_nursecall" | tail -20'

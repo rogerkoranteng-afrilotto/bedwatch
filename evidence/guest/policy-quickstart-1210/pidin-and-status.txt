@@ -1,0 +1,24 @@
+     pid Arguments
+       1 procnto-smp-instr -mr -d 022 -u 066 -F 2000 -P 20 
+12341281 bw_nursecall_t   data/bedwatch/bin/bw-nursecall                                                   bw_nursecall_t    70f 
+12341281 bw_nursecall_t   data/bedwatch/bin/bw-nursecall                                                   bw_nursecall_t    73f 
+12341284 bw_ham_t         data/bedwatch/bin/ham                                                            bw_ham_t          10r 
+12341284 bw_ham_t         data/bedwatch/bin/ham                                                            bw_ham_t         253r 
+12345381 bw_ham_t         data/bedwatch/bin/ham                                                            bw_ham_t          10r 
+12345382 bw_callmux_t     data/bedwatch/bin/bw-callmux                                                     bw_callmux_t      70f 
+12345383 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22f 
+12345383 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22r 
+12345384 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22f 
+12345384 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22r 
+12345385 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22f 
+12345385 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22r 
+12345386 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22f 
+12345386 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         bw_eye_sealed_t   22r 
+12632096 bw_board_t       data/bedwatch/bin/bw-board                                                       bw_board_t        21r 
+     pid Arguments
+12345382 bw-callmux -w /data/bedwatch/etc/ward.conf -B 1203 
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       2922 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     2922 s
+bed  4  open    settled          

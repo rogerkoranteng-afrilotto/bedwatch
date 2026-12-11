@@ -1,0 +1,16 @@
+## host uptime:  19:23:26 up  8:03,  1 user,  load average: 9.99, 8.36, 13.75
+       1 procnto-smp-instr -mr -d 022 -u 066 -F 2000 -P 20 
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),27(sudo),2001(abuild),36(screen),521(sensor)
+-- uid 1000 (ssh login, untyped/default, no policy pushed): try 63f, 20f, 19f
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)
+Sat Nov 14 19:23:26 UTC 2026
+     pid thread name          name               prio 
+Sat Nov 14 19:23:34 UTC 2026
+-- status after
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       19 s
+bed  2  CLOSED  MONITOR SILENT   7 s
+bed  3  CLOSED  ON THE FLOOR     20 s
+bed  4  CLOSED  MONITOR SILENT   7 s
+## ssh answered after the attack: Sat Nov 14 19:23:34 UTC 2026

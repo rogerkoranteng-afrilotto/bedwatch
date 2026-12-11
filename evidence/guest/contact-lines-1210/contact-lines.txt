@@ -1,0 +1,43 @@
+11:05:47 1. status and lines
+bed  1  CLOSED  OUT OF BED       6 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     7 s
+bed  4  open    settled          
+line 1=1 line 2=0 line 3=1 line 4=0 
+11:05:48 2. kill -9 bw-contacts ( 1683484); nursecall  1683485, callmux  1687586
+11:05:48 new bw-contacts  1892396 after 1x100 ms; right after:
+line 1=1 line 2=1 line 3=1 line 4=1 
+11:05:49 +0.6 s:
+line 1=1 line 2=0 line 3=1 line 4=0 
+bed  1  CLOSED  OUT OF BED       7 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     8 s
+bed  4  open    settled          
+nursecall now  1683485 (was  1683485), callmux now  1687586 (was  1687586)
+11:05:49 3. SIGSTOP bw-contacts ( 1892396) for 3 s
+11:05:50 relay while the line driver is stopped:
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       8 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     10 s
+bed  4  open    settled          
+11:05:53 CONT +0.6 s:
+line 1=1 line 2=0 line 3=1 line 4=0 
+bed  1  CLOSED  OUT OF BED       12 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     13 s
+bed  4  open    settled          
+Dec 10 11:05:35.963            bw_contacts.1683484             bedwatch      0  line 1 -> CLOSED
+Dec 10 11:05:48.446                    slm.1654819                  low      0  slm: [DEATH] Component 'bw-contacts'
+Dec 10 11:05:48.446                    slm.1654819                  low      0  slm: [START] Component 'bw-contacts'
+Dec 10 11:05:48.510            bw_contacts.1892396             bedwatch*     0  4 contact lines on /dev/bw-contacts, writer uid 1200
+Dec 10 11:05:48.696           bw_nursecall.1683485             bedwatch      0  contact 1 line /dev/bw-contacts/1: Bad file descriptor, retrying
+Dec 10 11:05:48.696           bw_nursecall.1683485             bedwatch      0  contact 2 line /dev/bw-contacts/2: Bad file descriptor, retrying
+Dec 10 11:05:48.696           bw_nursecall.1683485             bedwatch      0  contact 3 line /dev/bw-contacts/3: Bad file descriptor, retrying
+Dec 10 11:05:48.696           bw_nursecall.1683485             bedwatch      0  contact 4 line /dev/bw-contacts/4: Bad file descriptor, retrying
+Dec 10 11:05:48.717           bw_nursecall.1683485             bedwatch      0  contact 1 line /dev/bw-contacts/1: written again
+Dec 10 11:05:48.717            bw_contacts.1892396             bedwatch      0  line 2 -> open
+Dec 10 11:05:48.717           bw_nursecall.1683485             bedwatch      0  contact 2 line /dev/bw-contacts/2: written again
+Dec 10 11:05:48.717           bw_nursecall.1683485             bedwatch      0  contact 3 line /dev/bw-contacts/3: written again
+Dec 10 11:05:48.717            bw_contacts.1892396             bedwatch      0  line 4 -> open
+Dec 10 11:05:48.717           bw_nursecall.1683485             bedwatch      0  contact 4 line /dev/bw-contacts/4: written again

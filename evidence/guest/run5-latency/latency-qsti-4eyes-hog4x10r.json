@@ -1,0 +1,40 @@
+{
+  "label": "qsti 4 eyes, hog 4x10r, run5 host load 8.3",
+  "source": "tracelogger",
+  "frame_to_pose_done": {
+    "n": 1744,
+    "median_ms": 13.9,
+    "p95_ms": 107.09,
+    "p99_ms": 147.12,
+    "max_ms": 186.76
+  },
+  "capture_to_aggregator": {
+    "n": 1744,
+    "median_ms": 13.91,
+    "p95_ms": 107.18,
+    "p99_ms": 147.14,
+    "max_ms": 186.79
+  },
+  "capture_to_contact_closed": null,
+  "message_pass": {
+    "n": 1744,
+    "median_ms": 0.02,
+    "p95_ms": 0.02,
+    "p99_ms": 0.03,
+    "max_ms": 0.25
+  },
+  "command_to_contact": null,
+  "report_gap": {
+    "n": 1742,
+    "median_ms": 56.66,
+    "p95_ms": 153.91,
+    "p99_ms": 190.18,
+    "max_ms": 229.54
+  },
+  "deadline_after_last_report": null,
+  "trace_check": {
+    "sent": 1746,
+    "received": 1746,
+    "sent_but_not_received": 0
+  }
+}

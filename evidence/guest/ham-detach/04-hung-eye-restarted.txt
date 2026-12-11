@@ -1,0 +1,13 @@
+hang (STOP) eye pid=2666533 at 15:38:19
+--- pid 2666533 after 9s (HAM SIGKILLs a missed-beat eye; SLM restarts) ---
+pid 2666533 STILL PRESENT
+--- live eyes now ---
+2670630
+2674722
+2678820
+4108325
+--- HAMHBeat ---
+bw-eye1-hb.2674722
+bw-eye2-hb.2678820
+bw-eye3-hb.4108325
+bw-eye4-hb.2670630

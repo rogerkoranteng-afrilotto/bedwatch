@@ -1,0 +1,30 @@
+eye2=6344745
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       140 s
+bed  2  CLOSED  MONITOR SILENT   8 s
+bed  3  CLOSED  ON THE FLOOR     142 s
+bed  4  open    settled          
+mkdir: '/dev/shmem/bw-clear': Function not implemented
+chmod: /dev/shmem/bw-clear: No such file or directory
+total 0
+-rw-r--r--  2 root root 4096122 2026-11-14 19:41 board-after-clear.bmp
+-rw-r--r--  2 root root       0 2026-11-14 19:41 board.out
+-rw-r--r--  2 root root    4259 2026-11-14 19:41 slog2.txt
+-rw-r--r--  2 root root     228 2026-11-14 19:41 status-after.txt
+-rw-r--r--  2 root root     231 2026-11-14 19:41 status-before.txt
+Sat Nov 14 19:41:08 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       140 s
+bed  2  CLOSED  MONITOR SILENT   8 s
+bed  3  CLOSED  ON THE FLOOR     142 s
+bed  4  open    settled          
+Sat Nov 14 19:41:12 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       145 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     146 s
+bed  4  open    settled          
+Nov 14 19:37:21.446             bw_callmux.3260455             bedwatch      0  bed 2 -> settled
+Nov 14 19:40:59.558             bw_callmux.6344743             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 19:41:09.112               bw_board.7684140             bedwatch*     0  test hook: Clear call on bed 2
+Nov 14 19:41:09.112             bw_callmux.6344743             bedwatch      0  bed 2 -> settled

@@ -1,0 +1,31 @@
+## 2026-12-10T05:56:55Z x86_64 eye toolchain=cmake/qnx-x86_64-clang.cmake
+-- bedwatch: building the QNX eye processes for x86_64
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: ~/ward-vm/clone-1210/build-qnx-x86_64-eye
+[  4%] Building CXX object CMakeFiles/bw_core.dir/src/core/protocol.cpp.o
+[  9%] Building CXX object CMakeFiles/bw_core.dir/src/core/posture.cpp.o
+[ 13%] Building CXX object CMakeFiles/bw_core.dir/src/core/callmux.cpp.o
+[ 18%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_bank.cpp.o
+[ 22%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_driver.cpp.o
+[ 27%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_pump.cpp.o
+[ 31%] Building CXX object CMakeFiles/bw_core.dir/src/core/config.cpp.o
+[ 36%] Building CXX object CMakeFiles/bw_core.dir/src/core/clock.cpp.o
+[ 40%] Linking CXX static library libbw_core.a
+[ 40%] Built target bw_core
+[ 45%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/trace.cpp.o
+[ 50%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/pose_engine.cpp.o
+[ 54%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/ipc_qnx.cpp.o
+[ 59%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/rt.cpp.o
+[ 63%] Linking CXX static library libbw_platform.a
+[ 68%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/view_check.cpp.o
+[ 68%] Built target bw_platform
+[ 72%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/eye_pipeline.cpp.o
+[ 77%] Linking CXX static library libbw_vision.a
+[ 77%] Built target bw_vision
+[ 81%] Building CXX object CMakeFiles/bw-eye.dir/src/vision/capture_none.cpp.o
+[ 86%] Building CXX object CMakeFiles/bw-eye.dir/src/bin/eye_main.cpp.o
+[ 90%] Building CXX object CMakeFiles/bw-eye.dir/src/qnx/capture_camapi.cpp.o
+[ 95%] Building CXX object CMakeFiles/bw-eye.dir/src/qnx/eye_os_qnx.cpp.o
+[100%] Linking CXX executable bw-eye
+[100%] Built target bw-eye

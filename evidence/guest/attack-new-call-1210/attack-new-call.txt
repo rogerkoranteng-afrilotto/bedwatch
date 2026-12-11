@@ -1,0 +1,26 @@
+10:49:56 start; bed 2 eye pid 12345384
+bed  1  CLOSED  OUT OF BED       2993 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     2993 s
+bed  4  open    settled          
+10:50:00 SIGSTOP bed 2 eye (hog running)
+10:50:01 after 10x100 ms: bed  2  CLOSED  MONITOR SILENT   0 s
+10:50:01 board snapshot from a 21r bw-board
+10:50:05 board exit 0
+-rw-r--r--  1 1203 screen 3686538 2026-12-10 10:50 /tmp/bw-board-1203/attack.bmp
+10:50:05 end of root side
+bed  1  CLOSED  OUT OF BED       3002 s
+bed  2  CLOSED  MONITOR SILENT   3 s
+bed  3  CLOSED  ON THE FLOOR     3002 s
+bed  4  open    settled          
+Dec 10 08:51:06.275               bw_eye4.12345386             bedwatch      0  sealed (pid 12345386): no storage writes from here on
+Dec 10 08:51:06.275            bw_callmux.12345382             bedwatch      0  bed 4 eye up (pid 12345386, camera unit 5)
+Dec 10 08:51:06.281               bw_eye2.12345384             bedwatch      0  sealed (pid 12345384): no storage writes from here on
+Dec 10 08:51:06.281            bw_callmux.12345382             bedwatch      0  bed 2 eye up (pid 12345384, camera unit 3)
+Dec 10 10:00:02.716          bw_nursecall.12341281             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Dec 10 10:50:01.480            bw_callmux.12345382             bedwatch      0  bed 2 silent for 1000 ms
+Dec 10 08:51:06.275            bw_callmux.12345382             bedwatch      0  bed 4 eye up (pid 12345386, camera unit 5)
+Dec 10 08:51:06.281            bw_callmux.12345382             bedwatch      0  bed 2 eye up (pid 12345384, camera unit 3)
+Dec 10 10:00:02.716          bw_nursecall.12341281             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Dec 10 10:50:01.480            bw_callmux.12345382             bedwatch      0  bed 2 silent for 1000 ms
+Dec 10 10:50:17.632            bw_callmux.12345382             bedwatch      0  bed 2 eye up (pid 16130088, camera unit 3)

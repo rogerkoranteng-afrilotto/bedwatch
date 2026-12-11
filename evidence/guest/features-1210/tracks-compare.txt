@@ -1,0 +1,9 @@
+guest tracks (evidence/guest/features-1210/tracks-qnx) vs host bw-track over the same .mov files
+S2-ADL-01.csv   rows guest 171 host 171  max keypoint difference 0.0 px
+S2-ADL-17.csv   rows guest 175 host 175  max keypoint difference 0.8 px
+S2-Fall-15.csv  rows guest 175 host 175  max keypoint difference 0.6 px
+S2-Fall-24.csv  rows guest 107 host 107  max keypoint difference 0.0 px
+S3-ADL-03.csv   rows guest 149 host 149  max keypoint difference 0.0 px
+S3-ADL-12.csv   rows guest 160 host 160  max keypoint difference 0.0 px
+S3-Fall-18.csv  rows guest 178 host 178  max keypoint difference 0.0 px
+S4-Fall-15.csv  rows guest 73 host 73  max keypoint difference 0.0 px

@@ -1,0 +1,17 @@
+callmux: Ward 4 east: 4 beds on /dev/name/local/bedwatch-callmux
+callmux: bed 4 eye up (pid 11374635, camera unit 5)
+callmux: bed 3 eye up (pid 11370538, camera unit 4)
+callmux: bed 2 eye up (pid 11366441, camera unit 3)
+callmux: bed 1 eye up (pid 11366440, camera unit 2)
+callmux: bed 3 -> GETTING OUT
+callmux: bed 1 silent for 1000 ms
+callmux: bed 1 -> MONITOR SILENT
+callmux: bed 1 -> settled
+callmux: bed 1 -> GETTING OUT
+callmux: bed 2 silent for 1000 ms
+callmux: bed 2 -> MONITOR SILENT
+callmux: bed 2 -> settled
+callmux: bed 1 -> OUT OF BED
+callmux: bed 3 -> OUT OF BED
+callmux: bed 2 -> CAN'T SEE BED
+callmux: bed 2 -> settled

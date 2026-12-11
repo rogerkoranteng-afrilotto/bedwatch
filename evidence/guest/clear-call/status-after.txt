@@ -1,0 +1,6 @@
+Sat Nov 14 19:17:12 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       53 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     54 s
+bed  4  CLOSED  MONITOR SILENT   27 s

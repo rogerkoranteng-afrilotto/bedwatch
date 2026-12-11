@@ -1,0 +1,21 @@
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+uid=1000 gid=1000
+ham_connect: Permission denied
+ham_detach_name(bw-eye1-hb) = -1 Permission denied
+ham_entity_handle(bw-eye1-hb): ok
+ham_detach_self(handle) = -1 Bad file descriptor
+uid=1000 gid=1000
+ham_connect: Permission denied
+ham_detach_name(bw-eye2-hb) = -1 Permission denied
+ham_entity_handle(bw-eye2-hb): ok
+ham_detach_self(handle) = -1 Bad file descriptor
+uid=1000 gid=1000
+ham_connect: Permission denied
+ham_detach_name(bw-eye3-hb) = -1 Permission denied
+ham_entity_handle(bw-eye3-hb): ok
+ham_detach_self(handle) = -1 Bad file descriptor
+uid=1000 gid=1000
+ham_connect: Permission denied
+ham_detach_name(bw-eye4-hb) = -1 Permission denied
+ham_entity_handle(bw-eye4-hb): ok
+ham_detach_self(handle) = -1 Bad file descriptor

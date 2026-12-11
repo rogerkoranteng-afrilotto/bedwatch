@@ -1,0 +1,52 @@
+=== types and uids
+   16386 -                proc/boot/slm                                                                    
+12673072 bw_slm_t         proc/boot/slm                                                                    
+12689450 bw_nursecall_t   data/bedwatch/bin/bw-nursecall                                                   
+12689458 bw_ham_t         data/bedwatch/bin/ham                                                            
+12689459 bw_callmux_t     data/bedwatch/bin/bw-callmux                                                     
+12693556 bw_ham_t         data/bedwatch/bin/ham                                                            
+12693557 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+12693558 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+12693559 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+12693561 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+12689450       1200       1200 
+12689458          0        521 
+12689459       1201       1200 
+12693556          0        521 
+12693557       1202        521 
+12693558       1202        521 
+12693559       1202        521 
+12693561       1202        521 
+=== who may talk to the relay and the aggregator
+[root shell, untyped: cat status] rc=0 nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       281 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       273 s
+bed  4  open    settled          
+[bw_board_t uid 1203: cat status] rc=0 nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       281 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       273 s
+bed  4  open    settled          
+[bw_board_t uid 1203: write ctl] rc=1 sh: line 1: /dev/nursecall/ctl: Permission denied
+[bw_eye_sealed_t: cat status] rc=1 cat: /dev/nursecall/status: Operation not permitted
+[bw_eye_t: cat status] rc=1 cat: /dev/nursecall/status: Operation not permitted
+[root shell, untyped: ls callmux name] rc=0 nrw-rw-rw-  1 root root 0 2026-11-13 23:53 /dev/name/local/bedwatch-callmux
+=== storage seal: a QNX6 volume served in type qnx6fs_t
+total 8
+-rw-r--r--  1 root root     35 2026-11-13 23:03 README
+drwxrwxr-x  2 1202 sensor 4096 2026-11-13 23:03 incoming
+[bw_eye_t: write vault] rc=0 
+[bw_eye_sealed_t: write vault] rc=1 sh: line 1: /data/bedwatch/vault/incoming/from-sealed: Operation not permitted
+[bw_eye_sealed_t: read vault] rc=1 cat: /data/bedwatch/vault/README: Operation not permitted
+total 0
+-rw-r--r--  1 1202 sensor 6 2026-11-13 23:53 from-eye
+=== sealed eyes in slog2
+Nov 13 23:47:50.849               bw_eye4.12030006             bedwatch      0  sealed (pid 12030006): no storage writes from here on
+Nov 13 23:47:50.849               bw_eye2.12030003             bedwatch      0  sealed (pid 12030003): no storage writes from here on
+Nov 13 23:47:50.852               bw_eye1.12030002             bedwatch      0  sealed (pid 12030002): no storage writes from here on
+Nov 13 23:48:14.713               bw_eye2.12030003             bedwatch      0  aggregator went away or refused the report
+Nov 13 23:48:16.918               bw_eye3.12693559             bedwatch      0  sealed (pid 12693559): no storage writes from here on
+Nov 13 23:48:17.064               bw_eye2.12693558             bedwatch      0  sealed (pid 12693558): no storage writes from here on
+Nov 13 23:48:17.066               bw_eye1.12693557             bedwatch      0  sealed (pid 12693557): no storage writes from here on
+Nov 13 23:48:17.067               bw_eye4.12693561             bedwatch      0  sealed (pid 12693561): no storage writes from here on

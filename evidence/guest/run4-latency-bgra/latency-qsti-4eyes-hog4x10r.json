@@ -1,0 +1,58 @@
+{
+  "label": "QNX 8.0 QEMU, BGRA clips, 4 hogs at 10r",
+  "source": "tracelogger",
+  "frame_to_pose_done": {
+    "n": 983,
+    "median_ms": 34.34,
+    "p95_ms": 289.17,
+    "p99_ms": 437.56,
+    "max_ms": 1381.31
+  },
+  "capture_to_aggregator": {
+    "n": 983,
+    "median_ms": 34.37,
+    "p95_ms": 289.2,
+    "p99_ms": 437.58,
+    "max_ms": 1381.34
+  },
+  "capture_to_contact_closed": {
+    "n": 2,
+    "median_ms": 1289.79,
+    "p95_ms": 1381.39,
+    "p99_ms": 1381.39,
+    "max_ms": 1381.39
+  },
+  "message_pass": {
+    "n": 983,
+    "median_ms": 0.02,
+    "p95_ms": 0.03,
+    "p99_ms": 0.04,
+    "max_ms": 7.03
+  },
+  "command_to_contact": {
+    "n": 2,
+    "median_ms": 0.04,
+    "p95_ms": 0.05,
+    "p99_ms": 0.05,
+    "max_ms": 0.05
+  },
+  "report_gap": {
+    "n": 984,
+    "median_ms": 70.32,
+    "p95_ms": 358.98,
+    "p99_ms": 533.45,
+    "max_ms": 1389.88
+  },
+  "deadline_after_last_report": {
+    "n": 3,
+    "median_ms": 1000.6,
+    "p95_ms": 1000.79,
+    "p99_ms": 1000.79,
+    "max_ms": 1000.79
+  },
+  "trace_check": {
+    "sent": 988,
+    "received": 988,
+    "sent_but_not_received": 0
+  }
+}

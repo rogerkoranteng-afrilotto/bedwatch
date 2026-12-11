@@ -1,0 +1,14 @@
+PAD RACE on /tmp/bw-race-host/tracks: pressure pad (fires at the labelled standing onset, no pad delay) vs bedwatch
+clip        split pad fires    bw: legs over      ahead    bw: sits up      ahead
+S2-ADL-01   dev       7.30s            7.13s     +0.17s            1.47s     +5.83s
+S2-ADL-17   dev       3.50s            2.73s     +0.77s            1.60s     +1.90s
+S2-Fall-15  dev       7.70s            9.40s     -1.70s            1.47s     +6.23s
+S2-Fall-24  dev       2.00s            1.60s     +0.40s            1.60s     +0.40s
+S3-ADL-03   test      7.60s            2.40s     +5.20s            2.40s     +5.20s
+S3-ADL-12   test      8.10s            2.13s     +5.97s            2.13s     +5.97s
+S3-Fall-18  test      3.20s            1.60s     +1.60s            1.60s     +1.60s
+S4-Fall-15  test      1.70s            1.60s     +0.10s            1.60s     +0.10s
+held-out clips, "legs over the edge": 4 of 4 called before the pad, median 3.40 s ahead (min +0.10, max +5.97)
+held-out clips, "sits up": 4 of 4 called before the pad, median 3.40 s ahead (min +0.10, max +5.97)
+all exit clips, "legs over the edge": 7 of 8 called before the pad, median 0.58 s ahead (min -1.70, max +5.97)
+all exit clips, "sits up": 8 of 8 called before the pad, median 3.55 s ahead (min +0.10, max +6.23)

@@ -1,0 +1,46 @@
+== Sun Nov 15 03:23:41 PM UTC 2026 BUILDING.md §3 on the fresh install
+-- su probe as qnxuser BEFORE lockdown:
+'root'     uid=0(root) gid=0(root) groups=0(root)
+'qnxuser'  su: Authentication error
+-- rsu.sh before lockdown (sudo fallback): uid=0(root) gid=0(root) groups=0(root)
+camera5
+start=0
+-- after lockdown, rsu.sh (root key): uid=0(root) gid=0(root) groups=0(root)
+11493408 bw-eye              22f
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       3 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     4 s
+bed  4  open    settled          
+root:*
+-- as qnxuser: uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+'root'     su: Authentication error
+'qnxuser'  su: Authentication error
+'qnx'      su: Authentication error
+'password' su: Authentication error
+''         su: Authentication error
+sudo: a password is required
+sudo exit=1
+touch: '/data/bedwatch/bin/x': Permission denied
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)
+20f exit=1
+-- 19f attack by qnxuser (8 s, 4 threads), root sampler 74f every 0.5 s
+sampler-started
+attack start 15:24:09
+hog exit=0
+attack end 15:24:17
+      4 1 x 2 settled 2 closed controller alive
+     18 2 x 2 settled 2 closed controller alive
+40
+11493408 bw-eye              22f
+slog2 MONITOR SILENT/CANT SEE BED lines: 0
+-- Clear call bed 1
+bed  1  CLOSED  OUT OF BED       37 s
+bed  1  CLOSED  OUT OF BED       2 s
+Nov 15 15:24:31.426              bw_board.14188587             bedwatch*     0  test hook: Clear call on bed 1
+Nov 15 15:24:31.426            bw_callmux.11493407             bedwatch      0  bed 1 -> settled
+Nov 15 15:24:32.378            bw_callmux.11493407             bedwatch      0  bed 1 -> OUT OF BED
+(sampler: all 40 samples '2 settled 2 closed controller alive', 15:24:07-15:24:27, through the 15:24:09-15:24:17 hog)
+-- host: ssh root@VM with password 'root' (key withheld, PreferredAuthentications=password,keyboard-interactive)
+root@127.0.0.1's password: 
+root@127.0.0.1: Permission denied (publickey,password). | exit 255

@@ -1,0 +1,21 @@
+Nov 14 19:36:31.143             bw_callmux.3260455             bedwatch      0  bed 2 -> CAN'T SEE BED
+Nov 14 19:36:31.143           bw_nursecall.3252258             bedwatch      0  contact 2 CLOSED
+Nov 14 19:36:31.186             bw_callmux.3260455             bedwatch      0  bed 4 -> CAN'T SEE BED
+Nov 14 19:36:31.186           bw_nursecall.3252258             bedwatch      0  contact 4 CLOSED
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x3:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 7.8 fps
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 7.9 fps
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x5:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 7.9 fps
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x3:int32_t validateFramerate(thread_info_t*, double, double&)(568): Slow streaming status set
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x5:int32_t validateFramerate(thread_info_t*, double, double&)(568): Slow streaming status set
+Nov 14 19:36:37.187          sensor_service.888854                debug      0  unit 0x2:int32_t validateFramerate(thread_info_t*, double, double&)(568): Slow streaming status set
+Nov 14 19:36:37.188          sensor_service.888854                debug      0  unit 0x2:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 21f8da8000, client pointer = 137c202000
+Nov 14 19:36:37.198          sensor_service.888854                debug      0  unit 0x5:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 21f9570000, client pointer = 137c2a3ef0
+Nov 14 19:36:37.271          sensor_service.888854                debug      0  unit 0x3:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 21f738c000, client pointer = 137c201bd0
+Nov 14 19:36:37.271          sensor_service.888854                debug      0  unit 0x4:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 7.9 fps
+Nov 14 19:36:37.271          sensor_service.888854                debug      0  unit 0x4:int32_t validateFramerate(thread_info_t*, double, double&)(568): Slow streaming status set
+Nov 14 19:36:37.302          sensor_service.888854                debug      0  unit 0x4:void SwitchQueue::manageDroppedFrameInfo(QueueUser*, Buffer*)(1574): switch queue PREVIEWQ overflow - dropping buffer 21f833d000, client pointer = 137c32ef00
+Nov 14 19:36:37.568             bw_callmux.3260455             bedwatch      0  bed 4 -> settled
+Nov 14 19:36:37.568           bw_nursecall.3252258             bedwatch      0  contact 4 open
+Nov 14 19:36:37.630             bw_callmux.3260455             bedwatch      0  bed 2 -> settled
+Nov 14 19:36:37.630           bw_nursecall.3252258             bedwatch      0  contact 2 open
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           

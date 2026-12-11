@@ -1,0 +1,57 @@
+19:38:59.%N
+19:38:58
+bed  1  CLOSED  OUT OF BED       11 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     12 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RUNNING                                    
+19:39:07
+bed  1  CLOSED  OUT OF BED       20 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     21 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:39:08
+bed  1  CLOSED  OUT OF BED       21 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     22 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:39:09
+bed  1  CLOSED  OUT OF BED       22 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     23 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:39:10
+bed  1  CLOSED  OUT OF BED       23 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     24 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:39:11
+bed  1  CLOSED  OUT OF BED       24 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     25 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RUNNING                                    
+---
+Nov 14 19:38:38.750             bw_callmux.6344743             bedwatch      0  bed 4 eye up (pid 6344747, camera unit 5)
+Nov 14 19:38:38.750                bw_eye4.6344747             bedwatch      0  connected to the aggregator
+Nov 14 19:38:40.302             bw_callmux.6344743             bedwatch      0  bed 3 -> GETTING OUT
+Nov 14 19:38:40.302           bw_nursecall.6336548             bedwatch      0  contact 3 CLOSED
+Nov 14 19:38:41.308             bw_callmux.6344743             bedwatch      0  bed 1 -> GETTING OUT
+Nov 14 19:38:41.308           bw_nursecall.6336548             bedwatch      0  contact 1 CLOSED
+Nov 14 19:38:42.858             bw_callmux.6344743             bedwatch      0  bed 3 -> OUT OF BED
+Nov 14 19:38:42.858           bw_nursecall.6336548             bedwatch      0  contact 3 CLOSED
+Nov 14 19:38:45.640             bw_callmux.6344743             bedwatch      0  bed 3 -> ON THE FLOOR
+Nov 14 19:38:45.640           bw_nursecall.6336548             bedwatch      0  contact 3 CLOSED
+Nov 14 19:38:47.106             bw_callmux.6344743             bedwatch      0  bed 1 -> OUT OF BED
+Nov 14 19:38:47.106           bw_nursecall.6336548             bedwatch      0  contact 1 CLOSED
+ 6344744   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           

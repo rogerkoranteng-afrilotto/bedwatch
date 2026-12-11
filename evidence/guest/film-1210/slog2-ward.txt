@@ -1,0 +1,148 @@
+Dec 10 11:24:42.727                      slm.16386                  low      0  slm: Component 'console' (pid 10031123) died
+Dec 10 11:24:42.727                      slm.16386                  low      0  slm: [DEATH] Component 'console'
+Dec 10 11:24:42.727                      slm.16386                 high*     0  slm: Component 'console' (pid 10031123) terminated unexpectedly
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: Component 'console': repair restart
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: Set state of component 'console' to 'stopping'
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: [STOP] Component 'console'
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: Set state of component 'console' to 'dead'
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: Set state of component 'console' to 'starting'
+Dec 10 11:24:42.728                      slm.16386                  low      0  slm: [START] Component 'console'
+Dec 10 11:24:42.729                      slm.16386                  low      0  slm: Component 'console': Spawned process with pid 10186771
+Dec 10 11:24:42.729                      slm.16386                  low      0  slm: Set state of component 'console' to 'initialized'
+Dec 10 11:25:07.139                   slm.11452452                  low*     0  slm: [COMMAND] startup 'all'
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-contacts': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-nursecall': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-callmux': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-ham': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-eye1': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-eye2': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-eye3': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: Component 'bw-eye4': Mark active
+Dec 10 11:25:07.139                   slm.11452452                  low      0  slm: [START] Component 'bw-contacts'
+Dec 10 11:25:07.140                   slm.11452452                  low      0  slm: [START] Component 'bw-nursecall'
+Dec 10 11:25:07.141                   slm.11452452                  low      0  slm: [START] Component 'bw-ham'
+Dec 10 11:25:07.141                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-contacts'
+Dec 10 11:25:07.141                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-nursecall'
+Dec 10 11:25:07.141                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Dec 10 11:25:07.143          bw_nursecall.11485215             bedwatch*     0  contact lines: /dev/bw-contacts/%d (beds 1-4)
+Dec 10 11:25:07.143          bw_nursecall.11485215             bedwatch      0  4 contacts on /dev/nursecall, watchdog 500 ms
+Dec 10 11:25:07.144           bw_contacts.11485205             bedwatch*     0  4 contact lines on /dev/bw-contacts, writer uid 1200
+Dec 10 11:25:07.164           bw_contacts.11485205             bedwatch      0  line 1 -> open
+Dec 10 11:25:07.164           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:25:07.164           bw_contacts.11485205             bedwatch      0  line 3 -> open
+Dec 10 11:25:07.164           bw_contacts.11485205             bedwatch      0  line 4 -> open
+Dec 10 11:25:07.192                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-contacts'
+Dec 10 11:25:07.192                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-nursecall'
+Dec 10 11:25:07.192                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-ham'
+Dec 10 11:25:07.192                   slm.11452452                  low      0  slm: [START] Component 'bw-callmux'
+Dec 10 11:25:07.193                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-callmux'
+Dec 10 11:25:07.195            bw_callmux.11489314             bedwatch*     0  Ward 4 east: 4 beds on /dev/name/local/bedwatch-callmux
+Dec 10 11:25:07.244                   slm.11452452                  low      0  slm: [WAITFOR] Component 'bw-callmux'
+Dec 10 11:25:07.244                   slm.11452452                  low      0  slm: [START] Component 'bw-eye1'
+Dec 10 11:25:07.245                   slm.11452452                  low      0  slm: [START] Component 'bw-eye2'
+Dec 10 11:25:07.246                   slm.11452452                  low      0  slm: [START] Component 'bw-eye3'
+Dec 10 11:25:07.246                   slm.11452452                  low      0  slm: [START] Component 'bw-eye4'
+Dec 10 11:25:08.305               bw_eye4.11489319             bedwatch*     0  models warmed up in 165 ms
+Dec 10 11:25:08.305               bw_eye4.11489319             bedwatch      0  [camapi] Connected to slog2
+Dec 10 11:25:08.314               bw_eye2.11489317             bedwatch*     0  models warmed up in 159 ms
+Dec 10 11:25:08.314               bw_eye2.11489317             bedwatch      0  [camapi] Connected to slog2
+Dec 10 11:25:08.324               bw_eye3.11489318             bedwatch*     0  models warmed up in 166 ms
+Dec 10 11:25:08.324               bw_eye3.11489318             bedwatch      0  [camapi] Connected to slog2
+Dec 10 11:25:08.356               bw_eye1.11489315             bedwatch*     0  models warmed up in 161 ms
+Dec 10 11:25:08.356               bw_eye1.11489315             bedwatch      0  [camapi] Connected to slog2
+Dec 10 11:25:08.948               bw_eye2.11489317             bedwatch      0  sealed (pid 11489317): no storage writes from here on
+Dec 10 11:25:08.948               bw_eye2.11489317             bedwatch      0  bed 2 watching camera unit 3
+Dec 10 11:25:08.948               bw_eye2.11489317             bedwatch      0  connected to the aggregator
+Dec 10 11:25:08.948            bw_callmux.11489314             bedwatch      0  bed 2 eye up (pid 11489317, camera unit 3)
+Dec 10 11:25:08.951               bw_eye4.11489319             bedwatch      0  sealed (pid 11489319): no storage writes from here on
+Dec 10 11:25:08.951               bw_eye4.11489319             bedwatch      0  bed 4 watching camera unit 5
+Dec 10 11:25:08.951            bw_callmux.11489314             bedwatch      0  bed 4 eye up (pid 11489319, camera unit 5)
+Dec 10 11:25:08.951               bw_eye4.11489319             bedwatch      0  connected to the aggregator
+Dec 10 11:25:09.064               bw_eye3.11489318             bedwatch      0  sealed (pid 11489318): no storage writes from here on
+Dec 10 11:25:09.064               bw_eye3.11489318             bedwatch      0  bed 3 watching camera unit 4
+Dec 10 11:25:09.064            bw_callmux.11489314             bedwatch      0  bed 3 eye up (pid 11489318, camera unit 4)
+Dec 10 11:25:09.064               bw_eye3.11489318             bedwatch      0  connected to the aggregator
+Dec 10 11:25:09.071               bw_eye1.11489315             bedwatch      0  sealed (pid 11489315): no storage writes from here on
+Dec 10 11:25:09.071               bw_eye1.11489315             bedwatch      0  bed 1 watching camera unit 2
+Dec 10 11:25:09.071               bw_eye1.11489315             bedwatch      0  connected to the aggregator
+Dec 10 11:25:09.071            bw_callmux.11489314             bedwatch      0  bed 1 eye up (pid 11489315, camera unit 2)
+Dec 10 11:25:09.436           bw_board.11538475..0                 slog*   100  gltrace_context_init: failed name attach: 13
+Dec 10 11:25:10.798            bw_callmux.11489314             bedwatch      0  bed 3 -> GETTING OUT
+Dec 10 11:25:10.798          bw_nursecall.11485215             bedwatch      0  contact 3 CLOSED
+Dec 10 11:25:10.798           bw_contacts.11485205             bedwatch      0  line 3 -> CLOSED
+Dec 10 11:25:11.710            bw_callmux.11489314             bedwatch      0  bed 1 -> GETTING OUT
+Dec 10 11:25:11.710          bw_nursecall.11485215             bedwatch      0  contact 1 CLOSED
+Dec 10 11:25:11.710           bw_contacts.11485205             bedwatch      0  line 1 -> CLOSED
+Dec 10 11:25:13.289            bw_callmux.11489314             bedwatch      0  bed 3 -> OUT OF BED
+Dec 10 11:25:13.289          bw_nursecall.11485215             bedwatch      0  contact 3 CLOSED
+Dec 10 11:25:17.057            bw_callmux.11489314             bedwatch      0  bed 3 -> ON THE FLOOR
+Dec 10 11:25:17.057          bw_nursecall.11485215             bedwatch      0  contact 3 CLOSED
+Dec 10 11:25:18.648            bw_callmux.11489314             bedwatch      0  bed 1 -> OUT OF BED
+Dec 10 11:25:18.648          bw_nursecall.11485215             bedwatch      0  contact 1 CLOSED
+Dec 10 11:28:52.801            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:28:52.801          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:28:52.801           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:28:52.921            bw_callmux.11489314             bedwatch      0  bed 4 -> CAN'T SEE BED
+Dec 10 11:28:52.921          bw_nursecall.11485215             bedwatch      0  contact 4 CLOSED
+Dec 10 11:28:52.921           bw_contacts.11485205             bedwatch      0  line 4 -> CLOSED
+Dec 10 11:28:54.441            bw_callmux.11489314             bedwatch      0  bed 4 -> settled
+Dec 10 11:28:54.441          bw_nursecall.11485215             bedwatch      0  contact 4 open
+Dec 10 11:28:54.441           bw_contacts.11485205             bedwatch      0  line 4 -> open
+Dec 10 11:28:54.552            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:28:54.552          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:28:54.552           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:29:06.541            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:29:06.541          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:29:06.541           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:29:07.159            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:29:07.159          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:29:07.159           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:35:35.904              bw_board.21901360             bedwatch*     0  test hook: Clear call on bed 2
+Dec 10 11:38:07.365            bw_callmux.11489314             bedwatch      0  bed 2 silent for 1000 ms
+Dec 10 11:38:07.365            bw_callmux.11489314             bedwatch      0  bed 2 -> MONITOR SILENT
+Dec 10 11:38:07.365          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:38:07.365           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:38:15.737                   slm.11452452                  low      0  slm: [DEATH] Component 'bw-eye2'
+Dec 10 11:38:15.737                   slm.11452452                 high*     0  slm: Component 'bw-eye2' (pid 11489317) terminated by uncaught signal 9
+Dec 10 11:38:15.767                   slm.11452452                  low      0  slm: [STOP] Component 'bw-eye2'
+Dec 10 11:38:15.767                   slm.11452452                  low      0  slm: [START] Component 'bw-eye2'
+Dec 10 11:38:21.681               bw_eye2.24662053             bedwatch*     0  models warmed up in 113 ms
+Dec 10 11:38:21.681               bw_eye2.24662053             bedwatch      0  [camapi] Connected to slog2
+Dec 10 11:38:22.272               bw_eye2.24662053             bedwatch      0  sealed (pid 24662053): no storage writes from here on
+Dec 10 11:38:22.272               bw_eye2.24662053             bedwatch      0  bed 2 watching camera unit 3
+Dec 10 11:38:22.272            bw_callmux.11489314             bedwatch      0  bed 2 eye up (pid 24662053, camera unit 3)
+Dec 10 11:38:22.272               bw_eye2.24662053             bedwatch      0  connected to the aggregator (bed was armed), setup view restored
+Dec 10 11:39:02.706              bw_board.25112624             bedwatch*     0  test hook: Clear call on bed 2
+Dec 10 11:39:02.733            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:39:02.733          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:39:02.733           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:44:03.329            bw_callmux.11489314             bedwatch      0  bed 4 -> CAN'T SEE BED
+Dec 10 11:44:03.329          bw_nursecall.11485215             bedwatch      0  contact 4 CLOSED
+Dec 10 11:44:03.330           bw_contacts.11485205             bedwatch      0  line 4 -> CLOSED
+Dec 10 11:44:03.813            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:44:03.813          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:44:03.813           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:44:05.568            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:44:05.568          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:44:05.568           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:44:05.804            bw_callmux.11489314             bedwatch      0  bed 4 -> settled
+Dec 10 11:44:05.804          bw_nursecall.11485215             bedwatch      0  contact 4 open
+Dec 10 11:44:05.804           bw_contacts.11485205             bedwatch      0  line 4 -> open
+Dec 10 11:44:14.804            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:44:14.804          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:44:14.804           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:44:16.743            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:44:16.743          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:44:16.743           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:45:47.792            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:45:47.793          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:45:47.793           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:45:50.188            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:45:50.188          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:45:50.188           bw_contacts.11485205             bedwatch      0  line 2 -> open
+Dec 10 11:48:57.029            bw_callmux.11489314             bedwatch      0  bed 2 -> CAN'T SEE BED
+Dec 10 11:48:57.029          bw_nursecall.11485215             bedwatch      0  contact 2 CLOSED
+Dec 10 11:48:57.030           bw_contacts.11485205             bedwatch      0  line 2 -> CLOSED
+Dec 10 11:48:58.363            bw_callmux.11489314             bedwatch      0  bed 2 -> settled
+Dec 10 11:48:58.363          bw_nursecall.11485215             bedwatch      0  contact 2 open
+Dec 10 11:48:58.363           bw_contacts.11485205             bedwatch      0  line 2 -> open

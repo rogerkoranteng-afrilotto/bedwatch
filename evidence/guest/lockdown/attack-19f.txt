@@ -1,0 +1,22 @@
+Sat Nov 14 19:35:54 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       39 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     26 s
+bed  4  open    settled          
+     pid tid name                         prio STATE          Blocked                     
+Nov 14 19:34:03.794                    slm.1404963                 high      0  slm: Error while starting component 'bw-eye1': Permission denied
+Nov 14 19:34:03.794                    slm.1404963                  low      0  slm: Component 'bw-eye1': Mark inactive (error starting)
+Nov 14 19:34:03.814                    slm.1404963                  low      0  slm: [DEATH] Component 'bw-eye4'
+Nov 14 19:34:03.814                    slm.1404963                  low      0  slm: [START] Component 'bw-eye4'
+Nov 14 19:34:03.815                    slm.1404963                 high      0  slm: Error while starting component 'bw-eye4': Permission denied
+Nov 14 19:34:03.815                    slm.1404963                  low      0  slm: Component 'bw-eye4': Mark inactive (error starting)
+Nov 14 19:35:04.400                    slm.3244067                  low*     0  slm: [COMMAND] startup 'all'
+Nov 14 19:35:04.400                    slm.3244067                  low      0  slm: [START] Component 'bw-nursecall'
+Nov 14 19:35:04.407                    slm.3244067                  low      0  slm: [START] Component 'bw-ham'
+Nov 14 19:35:04.459                    slm.3244067                  low      0  slm: [START] Component 'bw-callmux'
+Nov 14 19:35:04.513                    slm.3244067                  low      0  slm: [START] Component 'bw-eye1'
+Nov 14 19:35:04.516                    slm.3244067                  low      0  slm: [START] Component 'bw-eye2'
+Nov 14 19:35:04.516                    slm.3244067                  low      0  slm: [START] Component 'bw-eye3'
+Nov 14 19:35:04.517                    slm.3244067                  low      0  slm: [START] Component 'bw-eye4'
+Nov 14 19:36:02.040                   sudo.3498016                 slog*     0  <37>Nov 14 19:36:02 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'slog2info | grep -E "bw-|slm" | grep -iE "silent|DEATH|eye up|deadline|START" | tail -15'

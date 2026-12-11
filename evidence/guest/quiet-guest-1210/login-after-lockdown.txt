@@ -1,0 +1,4 @@
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+sudo: a password is required
+bash: line 1: /data/bedwatch/bin/bw-eye: Permission denied
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)

@@ -1,0 +1,49 @@
++ id
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
++ sudo -n id
+sudo: a password is required
++ echo 'exit 1'
+exit 1
++ python3 su_probe.py
+'root'     su: Authentication error
+'qnxuser'  su: Authentication error
+'qnx'      su: Authentication error
+'password' su: Authentication error
+''         su: Authentication error
++ echo x
+bash: line 1: /data/bedwatch/bin/bw-eye: Permission denied
++ touch /data/bedwatch/bin/x
+touch: '/data/bedwatch/bin/x': Permission denied
++ touch /data/bedwatch/log/x
+touch: '/data/bedwatch/log/x': Permission denied
++ LD_LIBRARY_PATH=/data/bedwatch/lib
++ ./hamdet bw-eye1-hb
+uid=1000 gid=1000
+ham_connect: Operation not permitted
+ham_detach_name(bw-eye1-hb) = -1 Operation not permitted
+ham_entity_handle(bw-eye1-hb): No such file or directory
++ on -p 20f /data/bedwatch/bin/bw-hog 1 1
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)
++ echo '20f exit 1'
+20f exit 1
++ on -p 63f /data/bedwatch/bin/bw-hog 1 1
+on: Operation not permitted 63f exit 1
+(/data/bedwatch/bin/bw-hog)
++ echo '63f exit 1'
++ on -p 19f /data/bedwatch/bin/bw-hog 1 1
++ echo '19f exit 0'
+19f exit 0
++ /data/bedwatch/bin/bw-board -w /data/bedwatch/etc/ward.conf -f /data/bedwatch/fonts -s /tmp/q.bmp -t 2
+board snapshot as qnxuser exit 0
++ echo 'board snapshot as qnxuser exit 0'
++ ls -l /tmp/q.bmp
+-rw-r--r--  1 qnxuser qnxuser 3686538 2026-12-10 08:54 /tmp/q.bmp
++ cat /dev/nursecall/status
+cat: /dev/nursecall/status: Operation not permitted
++ echo 'status exit 1'
+status exit 1
++ cat /etc/shadow
++ head -1
+cat: /etc/shadow: Permission denied
+shadow exit 0
++ echo 'shadow exit 0'

@@ -1,0 +1,15 @@
+19:37:23
+ssh ok after 1.178626343s
+19:37:24
+ssh ok after .160415447s
+19:37:24
+ssh ok after .249657668s
+19:37:28
+ssh back
+
+# Note (written after reading slog2): this run does NOT show ssh answering during the attack.
+# slog2 has bed 2/4 -> CAN'T SEE BED at 19:37:14.8/.9 and -> settled at 19:37:21.4, so the hog ran
+# about 19:37:13-19:37:21. The root shell that launched it printed "hog-started 19:37:22", i.e. its own
+# `sleep 0.3; echo; date` did not run until the hog ended. The three ssh logins above started after
+# that and are post-attack. Conclusion: ssh does not answer during a 19f attack
+# and comes back when the hog ends.

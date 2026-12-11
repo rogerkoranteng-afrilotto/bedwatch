@@ -1,0 +1,11 @@
+QNX qnxqemu 8.0.0 2026/10/30-09:10:05EDT x86pc x86_64
+       1 procnto-smp-instr -mr -d 022 -u 066 -F 2000 -P 20 
+total 736
+-rw-r--r--  1 root root 54953 2026-12-10 16:45 S2-ADL-01.csv
+-rw-r--r--  1 root root 55610 2026-12-10 16:45 S2-ADL-17.csv
+-rw-r--r--  1 root root 56732 2026-12-10 16:46 S2-Fall-15.csv
+-rw-r--r--  1 root root 34790 2026-12-10 16:46 S2-Fall-24.csv
+-rw-r--r--  1 root root 48147 2026-12-10 16:46 S3-ADL-03.csv
+-rw-r--r--  1 root root 51653 2026-12-10 16:46 S3-ADL-12.csv
+-rw-r--r--  1 root root 52695 2026-12-10 16:47 S3-Fall-18.csv
+-rw-r--r--  1 root root 23731 2026-12-10 16:47 S4-Fall-15.csv

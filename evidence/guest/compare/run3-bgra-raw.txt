@@ -1,0 +1,17 @@
+target: evidence/guest/run3-bgra/slog2.txt
+host:   evidence/guest/run3-bgra/host-ward-mp4.log
+
+bed 1: MATCH
+  target: GETTING OUT > OUT OF BED
+  host:   GETTING OUT > settled > OUT OF BED
+bed 2: FAIL
+  target: (no call)
+  host:   MONITOR SILENT > settled
+bed 3: SAME
+  target: GETTING OUT > OUT OF BED > ON THE FLOOR
+  host:   GETTING OUT > OUT OF BED > ON THE FLOOR
+bed 4: SAME
+  target: (no call)
+  host:   (no call)
+
+FAIL: 3/4 beds agree

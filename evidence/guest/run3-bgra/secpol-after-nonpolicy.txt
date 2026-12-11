@@ -1,0 +1,41 @@
+total 1472
+drwxrwxrwx   2 root    root      4096 2026-11-14 18:18 .
+drwxrwxr-x  24 qnxuser qnxuser   4096 2026-11-14 18:18 ..
+-rw-r--r--   1 root    root         0 2026-11-14 18:20 bw-callmux.log
+policy pushed
+ 2195492 bw_nursecall_t   data/bedwatch/bin/bw-nursecall                                                   
+ 2195493 bw_ham_t         data/bedwatch/bin/ham                                                            
+ 2199590 bw_ham_t         data/bedwatch/bin/ham                                                            
+ 2199591 bw_callmux_t     data/bedwatch/bin/bw-callmux                                                     
+ 2199592 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+ 2199593 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+ 2199594 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+ 2199595 bw_eye_sealed_t  data/bedwatch/bin/bw-eye                                                         
+Nov 14 18:18:42.088             bw_callmux.1294375             bedwatch      0  bed 2 eye up (pid 1294377, camera unit 3)
+Nov 14 18:18:42.096             bw_callmux.1294375             bedwatch      0  bed 4 eye up (pid 1294379, camera unit 5)
+Nov 14 18:18:49.323             bw_callmux.1294375             bedwatch      0  bed 3 -> ON THE FLOOR
+Nov 14 18:27:04.806             bw_callmux.2199591             bedwatch      0  bed 3 eye up (pid 2199594, camera unit 4)
+Nov 14 18:27:04.815             bw_callmux.2199591             bedwatch      0  bed 2 eye up (pid 2199593, camera unit 3)
+Nov 14 18:27:04.815             bw_callmux.2199591             bedwatch      0  bed 1 eye up (pid 2199592, camera unit 2)
+Nov 14 18:27:04.817             bw_callmux.2199591             bedwatch      0  bed 4 eye up (pid 2199595, camera unit 5)
+Nov 14 18:27:13.717             bw_callmux.2199591             bedwatch      0  bed 3 -> ON THE FLOOR
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       27 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     26 s
+bed  4  open    settled          
+log
+log-argb-superseded
+log-before-prio
+log-before-secpol
+log-bisect
+log-ham-eacces
+log-hog20-wedge
+log-manual
+log-pre-reboot-224559
+log-prio1
+log-run2
+log-run2b
+log-s3run2
+log-starved-run
+log.prev.20261114-182702

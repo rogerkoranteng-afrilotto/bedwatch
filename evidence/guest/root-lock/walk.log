@@ -1,0 +1,96 @@
+== Sun Nov 15 03:18:58 PM UTC 2026 BUILDING.md §3 walk after lockdown, root via tools/qemu/vm/rsu.sh (key); qsti_*.sh re-pushed from this commit
+-- step 2 sensor + start_ward (lockdown runs inside)
+camera4
+camera5
+start=0
+     pid name               prio
+ 5890082 bw-eye              22f
+ 5890082 bw-eye              22f
+ 5890082 bw-eye              22f
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       4 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     5 s
+bed  4  open    settled          
+root:*
+-- step 3 as qnxuser: uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+sudo: a password is required
+sudo -n true exit=1
+sudo: a password is required
+sudo -n id exit=1
+Password:su: Authentication error
+su </dev/null exit=1
+'root'     su: Authentication error
+bash: line 1: /data/bedwatch/bin/bw-eye: Permission denied
+cp: /data/bedwatch/bin/bw-eye: Permission denied
+touch: '/data/bedwatch/bin/x': Permission denied
+on: Operation not permitted (/data/bedwatch/bin/bw-hog)
+20f exit=1
+-- 19f attack by qnxuser (8 s, 4 threads), root sampler at 74f reading /dev/nursecall/status every 0.5 s
+sampler-started
+attack start 15:19:34
+hog exit=0
+attack end 15:19:43
+15:19:31 2 settled 2 closed controller alive
+15:19:31 2 settled 2 closed controller alive
+15:19:32 2 settled 2 closed controller alive
+15:19:32 2 settled 2 closed controller alive
+15:19:33 2 settled 2 closed controller alive
+15:19:34 2 settled 2 closed controller alive
+15:19:34 2 settled 2 closed controller alive
+15:19:35 2 settled 2 closed controller alive
+15:19:36 2 settled 2 closed controller alive
+15:19:36 2 settled 2 closed controller alive
+15:19:37 2 settled 2 closed controller alive
+15:19:37 2 settled 2 closed controller alive
+15:19:38 2 settled 2 closed controller alive
+15:19:38 2 settled 2 closed controller alive
+15:19:39 2 settled 2 closed controller alive
+15:19:39 2 settled 2 closed controller alive
+15:19:40 2 settled 2 closed controller alive
+15:19:41 2 settled 2 closed controller alive
+15:19:41 2 settled 2 closed controller alive
+15:19:42 2 settled 2 closed controller alive
+15:19:42 2 settled 2 closed controller alive
+15:19:43 2 settled 2 closed controller alive
+15:19:44 2 settled 2 closed controller alive
+15:19:44 2 settled 2 closed controller alive
+15:19:45 2 settled 2 closed controller alive
+15:19:46 2 settled 2 closed controller alive
+15:19:46 2 settled 2 closed controller alive
+15:19:47 2 settled 2 closed controller alive
+15:19:48 2 settled 2 closed controller alive
+15:19:48 2 settled 2 closed controller alive
+15:19:49 2 settled 2 closed controller alive
+15:19:50 2 settled 2 closed controller alive
+15:19:50 2 settled 2 closed controller alive
+15:19:51 2 settled 2 closed controller alive
+15:19:51 2 settled 2 closed controller alive
+15:19:52 2 settled 2 closed controller alive
+15:19:53 2 settled 2 closed controller alive
+15:19:53 2 settled 2 closed controller alive
+15:19:54 2 settled 2 closed controller alive
+15:19:54 2 settled 2 closed controller alive
+15:19:55 2 settled 2 closed controller alive
+15:19:56 2 settled 2 closed controller alive
+15:19:56 2 settled 2 closed controller alive
+15:19:57 2 settled 2 closed controller alive
+ 5890082 bw-eye              22f
+0
+-- step 4 Clear call, bed 1 (latched OUT OF BED), via rsu.sh: sh /data/bedwatch/qsti_clear_call.sh 1
+Sun Nov 15 15:20:12 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       62 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     64 s
+bed  4  open    settled          
+Sun Nov 15 15:20:16 UTC 2026
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  GETTING OUT      0 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     68 s
+bed  4  open    settled          
+Nov 15 15:20:14.768               bw_board.8622123             bedwatch*     0  test hook: Clear call on bed 1
+Nov 15 15:20:14.768             bw_callmux.5890081             bedwatch      0  bed 1 -> settled
+Nov 15 15:20:16.082             bw_callmux.5890081             bedwatch      0  bed 1 -> GETTING OUT
+(bed 1 re-latched as GETTING OUT 0 s: the clip still shows the patient leaving the bed after the clear; timer reset shows the clear landed)

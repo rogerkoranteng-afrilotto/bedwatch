@@ -1,0 +1,159 @@
+=== 23:20:24 0. baseline
+ 3579940 data/bedwatch/bin/bw-nursecall                                                   
+ 3584037 data/bedwatch/bin/ham                                                            
+ 3588134 data/bedwatch/bin/ham                                                            
+ 3588135 data/bedwatch/bin/bw-callmux                                                     
+ 3588136 data/bedwatch/bin/bw-eye                                                         
+ 3588137 data/bedwatch/bin/bw-eye                                                         
+ 3588138 data/bedwatch/bin/bw-eye                                                         
+ 3588139 data/bedwatch/bin/bw-eye                                                         
+ 3846178 bin/bw-board                                                                     
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       1153 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       1157 s
+bed  4  open    settled          
+nrw-rw-rw-  1 root root 0 2026-11-13 23:20 /dev/name/local/bedwatch-callmux
+board snapshot /data/bedwatch/s3/s0-baseline.bmp
+=== 23:20:26 1. STOP bw-callmux (3588135): relay must go FAIL-SAFE within its 500 ms watchdog
+nursecall: 4 beds, watchdog 500 ms, FAIL-SAFE: controller silent, all contacts closed
+bed  1  CLOSED  MONITOR SILENT   0 s
+bed  2  CLOSED  MONITOR SILENT   0 s
+bed  3  CLOSED  MONITOR SILENT   0 s
+bed  4  CLOSED  MONITOR SILENT   0 s
+=== 23:20:27 eyes and board still running?
+ 3579940 data/bedwatch/bin/bw-nursecall                                                   
+ 3584037 data/bedwatch/bin/ham                                                            
+ 3588134 data/bedwatch/bin/ham                                                            
+ 3588135 data/bedwatch/bin/bw-callmux                                                     
+ 3588136 data/bedwatch/bin/bw-eye                                                         
+ 3588137 data/bedwatch/bin/bw-eye                                                         
+ 3588138 data/bedwatch/bin/bw-eye                                                         
+ 3588139 data/bedwatch/bin/bw-eye                                                         
+ 3846178 bin/bw-board                                                                     
+     pid STATE          
+ 3588136 CONDVAR        
+ 3588136 RECEIVE        
+ 3588136 REPLY          
+ 3588136 SEND           
+ 3588137 CONDVAR        
+ 3588137 RECEIVE        
+ 3588137 REPLY          
+board snapshot /data/bedwatch/s3/s1-callmux-stopped.bmp
+=== 23:20:33 1b. CONT bw-callmux
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       5 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       5 s
+bed  4  open    settled          
+=== 23:20:33 2. STOP bw-nursecall (3579940): relay hung; callmux keeps deciding, board says relay not answering
+board snapshot /data/bedwatch/s3/s2-relay-hung.bmp
+Nov 13 23:20:32.135             bw_callmux.3588135             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 13 23:20:33.077          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #101
+Nov 13 23:20:33.783             bw_callmux.3588135             bedwatch      0  relay not answering: decisions continue, board shows a relay fault
+Nov 13 23:20:37.468               bw_board.7282733             bedwatch*     0  wrote /data/bedwatch/s3/s2-relay-hung.bmp
+=== 23:20:38 2b. CONT bw-nursecall (+0.2 s)
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       0 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       0 s
+bed  4  open    settled          
+board snapshot /data/bedwatch/s3/s2b-relay-back.bmp
+=== 23:20:40 3. STOP bw-eye bed 1 (3588136): MONITOR SILENT in 1 s, HAM SIGKILL after 2 missed beats, SLM restart
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       4 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       4 s
+bed  4  open    settled          
+board snapshot /data/bedwatch/s3/s3-eye-stopped.bmp
+=== 23:20:45 3b. +4 s
+eye 1 pid before 3588136 after 7524392
+ 3579940 data/bedwatch/bin/bw-nursecall                                                   
+ 3584037 data/bedwatch/bin/ham                                                            
+ 3588134 data/bedwatch/bin/ham                                                            
+ 3588135 data/bedwatch/bin/bw-callmux                                                     
+ 3588137 data/bedwatch/bin/bw-eye                                                         
+ 3588138 data/bedwatch/bin/bw-eye                                                         
+ 3846178 bin/bw-board                                                                     
+ 7245867 data/bedwatch/bin/bw-eye                                                         
+ 7524392 data/bedwatch/bin/bw-eye                                                         
+Nov 13 23:20:37.823           bw_nursecall.3579940             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 13 23:20:37.983             bw_callmux.3588135             bedwatch      0  relay answering: every contact follows the board again
+Nov 13 23:20:39.694          sensor_service.847895                debug      0  unit 0x2:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #118
+Nov 13 23:20:40.272               bw_board.7352365             bedwatch*     0  wrote /data/bedwatch/s3/s2b-relay-back.bmp
+Nov 13 23:20:41.239          sensor_service.847895                debug      0  unit 0x4:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #99
+Nov 13 23:20:43.687          sensor_service.847895                debug      0  unit 0x2 stream 0x0:virtual int32_t StateVideoVF::setViewfinderType(const SensorClient::ClientContext*, CameraStreamHandler::CameraState&, camera_param_vf_type_t)(417): Starting local window
+Nov 13 23:20:43.688                bw_eye1.7524392             bedwatch      0  bed 1 watching camera unit 2
+Nov 13 23:20:43.688             bw_callmux.3588135             bedwatch      0  bed 1 eye up (pid 7524392, camera unit 2)
+Nov 13 23:20:44.650          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #102
+Nov 13 23:20:45.033          sensor_service.847895                debug      0  unit 0x5:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+=== 23:20:53 3c. +12 s
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       15 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       15 s
+bed  4  open    settled          
+=== 23:20:54 4. second hang of the restarted eye (7524392)
+eye 1 pid before 7524392 after 7823400
+Nov 13 23:20:43.688             bw_callmux.3588135             bedwatch      0  bed 1 eye up (pid 7524392, camera unit 2)
+Nov 13 23:20:44.650          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #102
+Nov 13 23:20:45.033          sensor_service.847895                debug      0  unit 0x5:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:20:53.048          sensor_service.847895                debug      0  unit 0x4:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #100
+Nov 13 23:20:53.562          sensor_service.847895                debug      0  unit 0x2:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:20:56.120          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #103
+Nov 13 23:20:56.933          sensor_service.847895                debug      0  unit 0x2 stream 0x0:virtual int32_t StateVideoVF::setViewfinderType(const SensorClient::ClientContext*, CameraStreamHandler::CameraState&, camera_param_vf_type_t)(417): Starting local window
+Nov 13 23:20:56.933                bw_eye1.7823400             bedwatch      0  bed 1 watching camera unit 2
+Nov 13 23:20:56.933             bw_callmux.3588135             bedwatch      0  bed 1 eye up (pid 7823400, camera unit 2)
+Nov 13 23:20:57.971          sensor_service.847895                debug      0  unit 0x5:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #2
+=== 23:21:04 5. STOP bw-eye bed 2 (3588137), KILL bw-callmux (3588135): restart reconciliation while a bed is silent
+=== 23:21:09 5b. callmux now 8134696
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       2 s
+bed  2  CLOSED  MONITOR SILENT   2 s
+bed  3  CLOSED  OUT OF BED       2 s
+bed  4  open    settled          
+board snapshot /data/bedwatch/s3/s5-aggregator-restarted.bmp
+=== 23:21:19 5c. eye 2 resumed or replaced: 8134698
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       12 s
+bed  2  CLOSED  MONITOR SILENT   12 s
+bed  3  CLOSED  OUT OF BED       12 s
+bed  4  open    settled          
+board snapshot /data/bedwatch/s3/s5c-after.bmp
+=== 23:21:21 6. frozen cameras: STOP the sensor service () for 6 s
+kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       17 s
+bed  2  CLOSED  MONITOR SILENT   17 s
+bed  3  CLOSED  OUT OF BED       17 s
+bed  4  open    settled          
+board snapshot /data/bedwatch/s3/s6-camera-stalled.bmp
+kill: usage: kill [-s sigspec | -n signum | -sigspec] pid | jobspec ... or kill -l [sigspec]
+=== 23:21:35 6b. sensor resumed
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       28 s
+bed  2  CLOSED  MONITOR SILENT   28 s
+bed  3  CLOSED  OUT OF BED       28 s
+bed  4  open    settled          
+ 3579940 data/bedwatch/bin/bw-nursecall                                                   
+ 3584037 data/bedwatch/bin/ham                                                            
+ 3588134 data/bedwatch/bin/ham                                                            
+ 3846178 bin/bw-board                                                                     
+ 8134696 data/bedwatch/bin/bw-callmux                                                     
+ 8134697 data/bedwatch/bin/bw-eye                                                         
+ 8134698 data/bedwatch/bin/bw-eye                                                         
+ 8134699 data/bedwatch/bin/bw-eye                                                         
+ 8134701 data/bedwatch/bin/bw-eye                                                         
+Nov 13 23:21:08.668             bw_callmux.8134696             bedwatch      0  bed 1 eye up (pid 8134697, camera unit 2)
+Nov 13 23:21:08.670             bw_callmux.8134696             bedwatch      0  bed 3 eye up (pid 8134699, camera unit 4)
+Nov 13 23:21:08.674             bw_callmux.8134696             bedwatch      0  bed 4 eye up (pid 8134701, camera unit 5)
+Nov 13 23:21:18.599          sensor_service.847895                debug      0  unit 0x2:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:21:20.115          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:21:20.592          sensor_service.847895                debug      0  unit 0x4:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:21:21.673          sensor_service.847895                debug      0  unit 0x5:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #1
+Nov 13 23:21:25.677               bw_board.8417319             bedwatch*     0  wrote /data/bedwatch/s3/s6-camera-stalled.bmp
+Nov 13 23:21:28.522          sensor_service.847895                debug      0  unit 0x2:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #2
+Nov 13 23:21:31.585          sensor_service.847895                debug      0  unit 0x3:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #2
+Nov 13 23:21:32.449          sensor_service.847895                debug      0  unit 0x4:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #2
+Nov 13 23:21:34.664          sensor_service.847895                debug      0  unit 0x5:void IspFile::decodeCallback(camera_buffer_t*, uint32_t)(285): Rewind #2
+=== 23:21:35 done

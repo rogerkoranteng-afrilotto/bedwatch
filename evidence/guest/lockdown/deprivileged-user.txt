@@ -1,0 +1,45 @@
+# De-privileged login user on the QSTI image (bedwatch review 6)
+# Captured 2026-11-15T15:03:38Z on target VM ~/ward-vm port 2235 (IFS -P 20),
+# after qsti_lockdown.sh removed qnxuser from groups sudo(27) + abuild(2001)
+# and disabled the %sudo / %abuild NOPASSWD sudoers grants.
+
+== id (no sudo, no abuild) ==
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+
+== sudo -n true  (was: silently root; now refused) ==
+sudo: a password is required
+exit=1
+
+== sudo -n id ==
+sudo: a password is required
+exit=1
+
+== su root -c id  (no root password for us) ==
+Password:su: Authentication error
+exit=1
+
+== overwrite a safety binary as qnxuser (root-owned 755 install) ==
+refused append /data/bedwatch/bin/bw-eye
+bash: line 2: /data/bedwatch/bin/bw-eye: Permission denied
+cp: /data/bedwatch/bin/bw-eye: Permission denied
+refused replace /data/bedwatch/bin/bw-eye
+bash: line 2: /data/bedwatch/bin/bw-nursecall: Permission denied
+refused append /data/bedwatch/bin/bw-nursecall
+cp: /data/bedwatch/bin/bw-nursecall: Permission denied
+refused replace /data/bedwatch/bin/bw-nursecall
+refused append /data/bedwatch/bin/bw-callmux
+bash: line 2: /data/bedwatch/bin/bw-callmux: Permission denied
+cp: /data/bedwatch/bin/bw-callmux: Permission denied
+refused replace /data/bedwatch/bin/bw-callmux
+-rwxr-xr-x  1 root root 1191544 2026-11-13 23:58 /data/bedwatch/bin/bw-eye
+
+== priority ceiling from the real de-privileged qnxuser login (-P 20 cap) ==
+-- procnto cap --
+-- qnxuser on -p 19f (<=20, allowed) --
+exit=0
+-- qnxuser on -p 20f (==cap, refused) --
+on: Operation not permitted (true)
+exit=1
+-- qnxuser on -p 63f (refused) --
+on: Operation not permitted (true)
+exit=1

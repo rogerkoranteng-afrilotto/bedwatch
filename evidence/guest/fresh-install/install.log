@@ -1,0 +1,26 @@
+== Sun Nov 15 03:23:17 PM UTC 2026 fresh overlay (qemu-img create over disk-qemu.vmdk), serial-key.py, then tools/qemu/vm/install_fresh.sh
+fonts
+lib
+log
+models
+qsti_clear_call.sh
+qsti_latency_load.sh
+qsti_lockdown.sh
+qsti_lowpriv_attack.sh
+qsti_seal_check.sh
+qsti_secpol_start.sh
+qsti_section3.sh
+qsti_sensor.sh
+qsti_start_ward.sh
+qsti_stop_ward.sh
+run_ward_qsti.sh
+
+/data/bedwatch/bin:
+bw-board
+bw-callmux
+bw-eye
+bw-ham
+bw-hog
+bw-nursecall
+ham
+77M	/data/bedwatch

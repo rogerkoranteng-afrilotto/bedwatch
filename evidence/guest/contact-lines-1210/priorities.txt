@@ -1,0 +1,11 @@
+bw-contacts  1892396   1  72f       1204 RECEIVE       
+bw-nursecall  1683485   1  71f       1200 RECEIVE       
+bw-nursecall  1683485   2  72f       1200 SEM           
+bw-nursecall  1683485   3  73f       1200 NANOSLEEP     
+bw-callmux  1687586   1  70f       1201 RECEIVE       
+bw-callmux  1687586   2  71f       1201 CONDVAR       
+4
+Dec 10 11:05:33.262                bw_eye2.1687589             bedwatch      0  sealed (pid 1687589): no storage writes from here on
+Dec 10 11:05:33.380                bw_eye4.1687591             bedwatch      0  sealed (pid 1687591): no storage writes from here on
+Dec 10 11:05:33.419                bw_eye1.1687588             bedwatch      0  sealed (pid 1687588): no storage writes from here on
+Dec 10 11:05:33.425                bw_eye3.1687590             bedwatch      0  sealed (pid 1687590): no storage writes from here on

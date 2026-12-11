@@ -1,0 +1,13 @@
+Nov 13 23:56:52.821            bw_callmux.17764393             bedwatch      0  bed 4 silent for 1000 ms
+Nov 13 23:56:59.859            bw_callmux.17764393             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 13 23:56:59.859            bw_callmux.17764393             bedwatch      0  bed 2 silent for 1000 ms
+Nov 13 23:56:59.859            bw_callmux.17764393             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 13 23:56:59.892                   slm.17743901                 high*     0  slm: Component 'bw-eye3' (pid 17764396) terminated by uncaught signal 9
+Nov 13 23:56:59.894                   slm.17743901                 high      0  slm: Component 'bw-eye2' (pid 17764395) terminated by uncaught signal 9
+Nov 13 23:56:59.896                   slm.17743901                 high      0  slm: Component 'bw-eye1' (pid 17764394) terminated by uncaught signal 9
+Nov 13 23:56:59.897                   slm.17743901                 high      0  slm: Component 'bw-eye4' (pid 17764397) terminated by uncaught signal 9
+Nov 13 23:57:00.945            bw_callmux.17764393             bedwatch      0  bed 4 eye up (pid 18010151, camera unit 5)
+Nov 13 23:57:01.084            bw_callmux.17764393             bedwatch      0  bed 1 eye up (pid 18006054, camera unit 2)
+Nov 13 23:57:01.084            bw_callmux.17764393             bedwatch      0  bed 2 eye up (pid 18001957, camera unit 3)
+Nov 13 23:57:01.084            bw_callmux.17764393             bedwatch      0  bed 3 eye up (pid 18001947, camera unit 4)
+Nov 13 23:57:01.171            bw_callmux.17764393             bedwatch      0  bed 2 -> settled

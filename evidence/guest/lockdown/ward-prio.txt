@@ -1,0 +1,5 @@
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  MONITOR SILENT   4 s
+bed  2  CLOSED  MONITOR SILENT   4 s
+bed  3  CLOSED  MONITOR SILENT   4 s
+bed  4  CLOSED  MONITOR SILENT   4 s

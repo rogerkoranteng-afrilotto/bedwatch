@@ -1,0 +1,33 @@
+Fri Nov 13 23:20:04 UTC 2026
+ 3579940 data/bedwatch/bin/bw-nursecall                                                   
+ 3584037 data/bedwatch/bin/ham                                                            
+ 3588134 data/bedwatch/bin/ham                                                            
+ 3588135 data/bedwatch/bin/bw-callmux                                                     
+ 3588136 data/bedwatch/bin/bw-eye                                                         
+ 3588137 data/bedwatch/bin/bw-eye                                                         
+ 3588138 data/bedwatch/bin/bw-eye                                                         
+ 3588139 data/bedwatch/bin/bw-eye                                                         
+ 3846178 bin/bw-board                                                                     
+     pid     sid 
+ 3588136       1 
+ 3588137       1 
+ 3588138       1 
+ 3588139       1 
+Ham Failures       : 0
+Guardian Failures  : 0
+Num Entities       : 4
+Nov 13 22:53:55.647                      slm.16386                  low      0  slm: Component 'root-fs' (pid 32774) died
+Nov 13 22:53:56.802                      slm.16386                  low      0  slm: Component 'network-init' (pid 81935) died
+Nov 13 22:53:56.890                      slm.16386                  low      0  slm: Component 'ca-trust-init' (pid 176145) died
+Nov 13 22:53:57.939                      slm.16386                  low      0  slm: Component 'post_start' (pid 155664) died
+Nov 13 22:54:01.404                      slm.16386                  low      0  slm: Component 'apk_start' (pid 180244) died
+Nov 13 22:54:01.534                      slm.16386                  low      0  slm: Component 'pam' (pid 417812) died
+Nov 13 22:54:31.411                 bw_eye4.938027             bedwatch      0  ham_attach_self: Permission denied (is ham running?)
+Nov 13 22:54:31.414                 bw_eye1.938024             bedwatch      0  ham_attach_self: Permission denied (is ham running?)
+Nov 13 22:54:31.414                 bw_eye3.938026             bedwatch      0  ham_attach_self: Permission denied (is ham running?)
+Nov 13 22:54:31.416                 bw_eye2.938025             bedwatch      0  ham_attach_self: Permission denied (is ham running?)
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       1133 s
+bed  2  open    settled          
+bed  3  CLOSED  OUT OF BED       1137 s
+bed  4  open    settled          

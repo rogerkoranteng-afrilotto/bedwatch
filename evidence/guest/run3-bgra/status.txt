@@ -1,0 +1,5 @@
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       103 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     104 s
+bed  4  open    settled          

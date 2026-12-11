@@ -1,0 +1,32 @@
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),27(sudo),2001(abuild),36(screen),521(sensor)
+bash: line 1: /data/bedwatch/bin/bw-eye: Permission denied
+refused append /data/bedwatch/bin/bw-eye
+bash: line 1: /data/bedwatch/bin/bw-callmux: Permission denied
+refused append /data/bedwatch/bin/bw-callmux
+refused append /data/bedwatch/bin/bw-nursecall
+refused append /data/bedwatch/bin/bw-board
+bash: line 1: /data/bedwatch/bin/bw-nursecall: Permission denied
+bash: line 1: /data/bedwatch/bin/bw-board: Permission denied
+refused append /data/bedwatch/bin/ham
+bash: line 1: /data/bedwatch/bin/ham: Permission denied
+bash: line 1: /data/bedwatch/etc/ward.conf: Permission denied
+refused append /data/bedwatch/etc/ward.conf
+refused append /data/bedwatch/etc/thresholds.conf
+refused append /data/bedwatch/etc/bedwatch-qsti.slm.xml
+bash: line 1: /data/bedwatch/etc/thresholds.conf: Permission denied
+bash: line 1: /data/bedwatch/etc/bedwatch-qsti.slm.xml: Permission denied
+refused append /data/bedwatch/qsti_start_ward.sh
+bash: line 1: /data/bedwatch/qsti_start_ward.sh: Permission denied
+bash: line 1: /data/bedwatch/log/bw-eye1.log: Permission denied
+refused append /data/bedwatch/log/bw-eye1.log
+refused create in /data/bedwatch
+refused create in /data/bedwatch/bin
+refused create in /data/bedwatch/etc
+refused create in /data/bedwatch/models
+refused create in /data/bedwatch/log
+refused rename bw-eye
+refused replace bw-eye
+rtmpose-t-body7.onnx
+yolox_tiny.onnx
+bash: line 1: /data/bedwatch/models/rtmpose-t-body7.onnx: Permission denied
+refused append model

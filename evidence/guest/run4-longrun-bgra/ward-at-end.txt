@@ -1,0 +1,26 @@
+Sat Nov 14 18:41:59 UTC 2026
+  929828 data/bedwatch/bin/bw-nursecall                                                   
+  929829 data/bedwatch/bin/ham                                                            
+  933926 data/bedwatch/bin/ham                                                            
+  933927 data/bedwatch/bin/bw-callmux                                                     
+  933928 data/bedwatch/bin/bw-eye                                                         
+  933929 data/bedwatch/bin/bw-eye                                                         
+  933930 data/bedwatch/bin/bw-eye                                                         
+  933931 data/bedwatch/bin/bw-eye                                                         
+Ham Pid            : 929829
+Guardian Pid       : 933926
+Ham Start Time     : 2026/11/14 18:31:22:379149769
+Ham Failures       : 0
+Guardian Failures  : 0
+Num Entities       : 4
+Num Conditions     : 4
+Num Actions        : 4
+Num Fail Actions   : 0
+Current Verbosity  : 0
+silent_or_refused_lines=6
+Nov 14 18:37:12.595            bw_nursecall.929828             bedwatch      0  controller silent: FAIL-SAFE, all contacts closed
+Nov 14 18:37:13.144              bw_callmux.933927             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 18:37:13.144              bw_callmux.933927             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 18:37:13.286              bw_callmux.933927             bedwatch      0  bed 2 silent for 1000 ms
+Nov 14 18:37:13.286              bw_callmux.933927             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 18:41:59.270                   sudo.2248736                 slog*     0  <37>Nov 14 18:41:59 sudo:  qnxuser : PWD=~qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'date; pidin -f an | grep -E "bw-|ham"; cat /proc/ham/.info | head -10; echo silent_or_refused_lines=$

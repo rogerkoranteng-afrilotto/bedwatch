@@ -1,0 +1,20 @@
+Nov 14 19:16:09.730              bw_callmux.954407             bedwatch*     0  Ward 4 east: 4 beds on /dev/name/local/bedwatch-callmux
+Nov 14 19:16:11.081              bw_callmux.954407             bedwatch      0  bed 3 eye up (pid 954410, camera unit 4)
+Nov 14 19:16:11.087              bw_callmux.954407             bedwatch      0  bed 2 eye up (pid 954409, camera unit 3)
+Nov 14 19:16:11.101              bw_callmux.954407             bedwatch      0  bed 1 eye up (pid 954408, camera unit 2)
+Nov 14 19:16:11.105              bw_callmux.954407             bedwatch      0  bed 4 eye up (pid 954411, camera unit 5)
+Nov 14 19:16:12.811              bw_callmux.954407             bedwatch      0  bed 3 -> GETTING OUT
+Nov 14 19:16:13.655              bw_callmux.954407             bedwatch      0  bed 1 -> GETTING OUT
+Nov 14 19:16:15.194              bw_callmux.954407             bedwatch      0  bed 3 -> OUT OF BED
+Nov 14 19:16:18.383              bw_callmux.954407             bedwatch      0  bed 3 -> ON THE FLOOR
+Nov 14 19:16:19.501              bw_callmux.954407             bedwatch      0  bed 1 -> OUT OF BED
+Nov 14 19:16:44.895              bw_callmux.954407             bedwatch      0  bed 2 silent for 1000 ms
+Nov 14 19:16:44.895              bw_callmux.954407             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 19:16:44.906              bw_callmux.954407             bedwatch      0  bed 4 silent for 1000 ms
+Nov 14 19:16:44.906              bw_callmux.954407             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 19:16:53.090              bw_callmux.954407             bedwatch      0  bed 4 eye up (pid 1208354, camera unit 5)
+Nov 14 19:16:53.092              bw_callmux.954407             bedwatch      0  bed 1 eye up (pid 1220648, camera unit 2)
+Nov 14 19:16:53.094              bw_callmux.954407             bedwatch      0  bed 3 eye up (pid 1212458, camera unit 4)
+Nov 14 19:16:53.094              bw_callmux.954407             bedwatch      0  bed 2 eye up (pid 1216553, camera unit 3)
+Nov 14 19:17:09.179               bw_board.1323052             bedwatch*     0  test hook: Clear call on bed 2
+Nov 14 19:17:09.179              bw_callmux.954407             bedwatch      0  bed 2 -> settled

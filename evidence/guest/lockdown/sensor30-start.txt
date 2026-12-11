@@ -1,0 +1,16 @@
+camera1
+camera2
+camera3
+camera4
+camera5
+      3 22r
+      4 23r
+      4 29r
+     10 30r
+      8 31r
+      1 prio
+nursecall: 4 beds, watchdog 500 ms, controller alive
+bed  1  CLOSED  OUT OF BED       2 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     3 s
+bed  4  open    settled          

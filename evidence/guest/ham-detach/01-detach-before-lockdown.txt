@@ -1,0 +1,5 @@
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen),521(sensor)
+uid=1000 gid=1000
+ham_connect: ok
+ham_detach_name(bw-eye1-hb) = 0 
+ham_entity_handle(bw-eye1-hb): No such file or directory

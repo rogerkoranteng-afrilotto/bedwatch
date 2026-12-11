@@ -1,0 +1,40 @@
+{
+  "label": "QNX 8.0 quick-start image, QEMU x86_64 KVM 4 vCPU, 4 eyes (12f) on camapi file cameras, CPU hog with 4 threads at 10r, tracelogger 40r, 30 s",
+  "source": "tracelogger",
+  "frame_to_pose_done": {
+    "n": 1649,
+    "median_ms": 23.67,
+    "p95_ms": 119.73,
+    "p99_ms": 138.61,
+    "max_ms": 196.69
+  },
+  "capture_to_aggregator": {
+    "n": 1649,
+    "median_ms": 23.69,
+    "p95_ms": 119.75,
+    "p99_ms": 138.63,
+    "max_ms": 196.71
+  },
+  "capture_to_contact_closed": null,
+  "message_pass": {
+    "n": 1649,
+    "median_ms": 0.02,
+    "p95_ms": 0.02,
+    "p99_ms": 0.03,
+    "max_ms": 0.09
+  },
+  "command_to_contact": null,
+  "report_gap": {
+    "n": 1648,
+    "median_ms": 60.09,
+    "p95_ms": 163.49,
+    "p99_ms": 189.85,
+    "max_ms": 244.18
+  },
+  "deadline_after_last_report": null,
+  "trace_check": {
+    "sent": 1652,
+    "received": 1652,
+    "sent_but_not_received": 0
+  }
+}

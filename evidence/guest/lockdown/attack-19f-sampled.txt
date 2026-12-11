@@ -1,0 +1,52 @@
+19:36:28
+bed  1  CLOSED  OUT OF BED       73 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     60 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:36:37
+bed  1  CLOSED  OUT OF BED       82 s
+bed  2  CLOSED  CAN'T SEE BED    6 s
+bed  3  CLOSED  ON THE FLOOR     70 s
+bed  4  CLOSED  CAN'T SEE BED    6 s
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RUNNING                                    
+19:36:38
+bed  1  CLOSED  OUT OF BED       83 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     71 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:36:39
+bed  1  CLOSED  OUT OF BED       84 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     72 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RUNNING                                    
+19:36:40
+bed  1  CLOSED  OUT OF BED       86 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     73 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RECEIVE        1                           
+19:36:42
+bed  1  CLOSED  OUT OF BED       87 s
+bed  2  open    settled          
+bed  3  CLOSED  ON THE FLOOR     74 s
+bed  4  open    settled          
+     pid tid prio STATE         
+ 3260456   1 data/bedwatch/bin/bw-eye      22f RUNNING                                    
+Nov 14 19:34:03.794                    slm.1404963                  low      0  slm: [DEATH] Component 'bw-eye1'
+Nov 14 19:34:03.814                    slm.1404963                  low      0  slm: [DEATH] Component 'bw-eye4'
+Nov 14 19:34:22.151             bw_callmux.1421351             bedwatch      0  bed 1 -> MONITOR SILENT
+Nov 14 19:34:22.151             bw_callmux.1421351             bedwatch      0  bed 2 -> MONITOR SILENT
+Nov 14 19:34:22.151             bw_callmux.1421351             bedwatch      0  bed 3 -> MONITOR SILENT
+Nov 14 19:34:22.151             bw_callmux.1421351             bedwatch      0  bed 4 -> MONITOR SILENT
+Nov 14 19:35:05.926             bw_callmux.3260455             bedwatch      0  bed 2 eye up (pid 3260457, camera unit 3)
+Nov 14 19:35:05.990             bw_callmux.3260455             bedwatch      0  bed 3 eye up (pid 3260458, camera unit 4)
+Nov 14 19:35:05.995             bw_callmux.3260455             bedwatch      0  bed 1 eye up (pid 3260456, camera unit 2)
+Nov 14 19:35:06.140             bw_callmux.3260455             bedwatch      0  bed 4 eye up (pid 3260459, camera unit 5)
