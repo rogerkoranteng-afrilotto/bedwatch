@@ -1,0 +1,10 @@
+note: after the lockdown: the login user, uid 1000, has no way back to root
+user: id
+user: sudo -n id; echo "exit $?"
+user: python3 su_guess.py
+note: it cannot touch the installed ward
+user: echo x >> /data/bedwatch/bin/bw-eye; touch /data/bedwatch/bin/x
+note: it cannot remove HAM's watch on the bed cameras
+user: LD_LIBRARY_PATH=/data/bedwatch/lib ./hamdet bw-eye1-hb
+note: and the -P 20 cap holds: priority 20 and above is refused
+user: on -p 20f /data/bedwatch/bin/bw-hog 8 4; on -p 63f /data/bedwatch/bin/bw-hog 8 4

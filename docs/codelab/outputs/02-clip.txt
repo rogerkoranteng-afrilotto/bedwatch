@@ -1,0 +1,7 @@
+$ tools/make_mov.sh "data/raw/gmdcsa24/Subject 3/ADL/03.mp4" out/codelab/bed.mov
+stream|codec_name=rawvideo|codec_tag_string=raw |width=640|height=360|pix_fmt=argb|nb_frames=149
+$ ls -l out/codelab/bed.mov
+137319733 out/codelab/bed.mov
+$ ffmpeg -v error -i out/codelab/bed.mov -frames:v 1 -c:v copy -f rawvideo -y out/codelab/frame0.raw
+$ od -An -tu1 -N4 out/codelab/frame0.raw
+  19  48  42 255

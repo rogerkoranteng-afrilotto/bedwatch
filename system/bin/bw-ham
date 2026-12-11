@@ -1,0 +1,11 @@
+#!/bin/sh
+# Start HAM so that non-root eyes can attach to it.
+# Measured on QNX 8.0: for each ham_attach_self() HAM creates the heartbeat
+# object /dev/shmem/HAMHBeat/<name>.<pid> with shm_open(O_CREAT, 0666 & ~umask),
+# owned by HAM's own uid:gid, and the eye's libham then opens it read-write.
+# With root:root and umask 022 the eye (1202:521) gets EACCES. SLM starts this
+# script as 0:521; umask 007 makes those objects rw for group 521 (the eyes)
+# and closed to everyone else. -G 521 does the same for /proc/ham/.ctl.
+#   bw-ham <path to ham>
+umask 007
+exec "${1:-/proc/boot/ham}" -G 521

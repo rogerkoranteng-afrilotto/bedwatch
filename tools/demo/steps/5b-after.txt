@@ -1,0 +1,3 @@
+note: the aggregator took the Clear from the board's uid: bed 2 open on the relay and on its line, beds 1 and 3 still calling
+root: slog2info | grep -E 'bw_callmux|bw_nursecall|bw_contacts' | grep -E 'staff|bed 2|contact 2|line 2' | tail -4 | cut -c8-19,62-
+root: cat /dev/nursecall/status; for b in 1 2 3 4; do printf "line %d=%s  " $b "$(cat /dev/bw-contacts/$b)"; done; echo

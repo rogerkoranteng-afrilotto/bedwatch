@@ -1,0 +1,4 @@
+note: the eight dataset clips where a patient gets out of bed, as raw camera clips; each goes through the eye's own models on this guest
+host: tools/padrace/race_on_guest.sh
+note: pressure pad vs bedwatch, scored on the guest
+root: cd /data/bedwatch/padrace && LD_LIBRARY_PATH=/data/bedwatch/lib /data/bedwatch/bin/bw-eval -l gmdcsa24.csv -z zones.csv -c thresholds.conf -t /tmp/race/tracks -R | tee /tmp/race/pad-race.txt

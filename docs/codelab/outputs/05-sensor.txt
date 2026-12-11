@@ -1,0 +1,6 @@
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/5-sensor.sh
+total 0
+-rw-rw----  1 521 sensor 0 2026-12-10 23:40 camera1
+-rw-rw----  1 521 sensor 0 2026-12-10 23:40 camera2
+     pid Arguments
+10485779 sensor -U 521:521 -r /data/share/sensor -c /data/codelab/sensor_codelab.conf 

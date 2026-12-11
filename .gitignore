@@ -1,0 +1,12 @@
+legacy/
+build*/
+third_party/onnxruntime-*/
+models/*.onnx
+data/raw/
+data/clips/
+out/
+*.kev
+__pycache__/
+.cache/
+data/tracks.new/
+/build-qnx-secpol.bin

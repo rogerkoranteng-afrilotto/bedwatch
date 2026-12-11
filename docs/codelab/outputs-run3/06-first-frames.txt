@@ -1,0 +1,6 @@
+$ tools/qemu/vm/ward-login.sh '/data/codelab/camwatch 2 & sleep 3; kill $!'
+15:18:34.729 camwatch[10543136] ham_attach_self: No such file or directory (is ham running?)
+15:18:34.815 camwatch[10543136] camera unit 2 open, waiting for frame pulses
+15:18:34.819 camwatch[10543136] frame 0 640x360 ts=62325813 us px0 B,G,R,A = 19,48,42,255
+15:18:35.818 camwatch[10543136] frame 15 640x360 ts=63325813 us px0 B,G,R,A = 50,40,59,255
+15:18:36.818 camwatch[10543136] frame 30 640x360 ts=64325813 us px0 B,G,R,A = 48,39,62,255

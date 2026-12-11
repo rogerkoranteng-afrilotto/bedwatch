@@ -1,0 +1,15 @@
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/7-ham-slm.sh
+/proc/ham is up
+     pid tid name               prio
+10637347   1 ham                 10r
+10637347   2 ham                 10r
+10637347   3 ham                 63r
+10637347   4 ham                 63r
+     pid Arguments
+10674214 camwatch 2 1000 /data/codelab/camwatch.log 
+HAM entities: camwatch-hb
+23:44:13.748 camwatch[10674214] ham: camwatch-hb, beat every 1000 ms, SIGKILL after 2 missed
+23:44:13.811 camwatch[10674214] camera unit 2 open, waiting for frame pulses
+23:44:13.815 camwatch[10674214] frame 0 640x360 ts=70168700 us px0 B,G,R,A = 19,48,42,255
+23:44:14.815 camwatch[10674214] frame 15 640x360 ts=71168700 us px0 B,G,R,A = 50,40,59,255
+23:44:15.815 camwatch[10674214] frame 30 640x360 ts=72168700 us px0 B,G,R,A = 48,39,62,255

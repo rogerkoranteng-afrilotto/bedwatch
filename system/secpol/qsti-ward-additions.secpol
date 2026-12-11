@@ -1,0 +1,68 @@
+# Pushing bedwatch.secpol at run time on the QNX 8.0 quick-start image (QSTI).
+# Compiled together with bedwatch.secpol (tools/qemu/qsti_policy_blob.sh).
+#
+# The QSTI boots with no policy. After `secpolpush`, everything the image
+# started earlier runs untyped: type ID 0, the reserved type `default`. Per the
+# QNX security guide, any process may connect to a channel of type `default`,
+# so the image's own services (filesystems, slogger2, sensor, screen, sshd)
+# keep working, and bedwatch's typed processes can reach them.
+# The other direction is what the check is about: an untyped process (a root
+# shell) cannot connect to bedwatch's typed channels unless a rule says so.
+#
+# Not a production policy: in a secure image every process is typed, the
+# filesystem is qnx6fs_t, and `default` is never used. On the QSTI the system
+# filesystem stays untyped, so the storage seal is checked against a second
+# QNX6 volume that devb-loopback serves in type qnx6fs_t (/data/bedwatch/vault).
+
+type default;
+
+# The image's untyped services must still be able to register paths and links
+# after the push (sshd sessions, io-sock, mqueue, ...), with any file type: with
+# only `/...` (_FTYPE_ANY) a block driver started after the push failed with
+# "unable to start block filesystems - Permission denied".
+allow_attach default */...;
+allow_link default /...;
+
+# Our own SLM instance (/dev/slm-bedwatch). It starts each component in its
+# type, so it may switch its children to bedwatch's types, and it polls their
+# paths (<SLM:waitfor>).
+type bw_slm_t;
+allow_attach bw_slm_t /dev/slm-bedwatch;
+allow bw_slm_t self : ability {
+    spawn fork wait signal priority schedule setuid setgid spawn_setuid spawn_setgid
+    pathspace public_channel getid session pgrp rlimit umask prot_exec
+    settypeid:bw_contacts_t,bw_nursecall_t,bw_callmux_t,bw_eye_t,bw_ham_t,bw_board_t
+    # SLM starts every component as a new application (POSIX_SPAWN_NEWAPP):
+    # without child_newapp each start fails with EPERM (found on the target by
+    # granting all abilities, then halving the list).
+    child_newapp
+};
+allow bw_slm_t { bw_contacts_t bw_nursecall_t bw_callmux_t bw_ham_t } : channel connect;
+
+# HAM (QNX's program) in bw_ham_t: /proc/ham, its heartbeat objects, SIGKILL
+# for an eye of another uid. A broad set until secpolgenerate trims it.
+allow_attach bw_ham_t { /proc/ham /proc/ham/... };
+allow bw_ham_t self : ability {
+    spawn fork wait signal priority schedule getid setuid setgid pathspace
+    public_channel connection prot_exec umask rlimit xprocess_query
+};
+
+# Servers: public channels for resmgr_attach() / name_attach().
+allow { bw_contacts_t bw_nursecall_t bw_callmux_t } self : ability { nonroot public_channel };
+
+# The test volume's server (QNX's devb-loopback + io-blk + fs-qnx6.so). With
+# a shorter list than the one below it ran but never registered /dev/lo0; it
+# was not narrowed further because it only stands in for the image's typed
+# filesystem in the seal check.
+# io-blk's registrations (/dev/lo0, partitions, mount requests, the mounted
+# volume) are not narrowed here: narrower rules ({ */dev/lo* mount:/ ... })
+# still left devb-loopback without /dev/lo0, and this server only exists to be
+# a typed filesystem for the seal check.
+allow_attach qnx6fs_t */...;
+allow qnx6fs_t self : ability {
+    spawn fork wait signal priority getid setuid setgid pathspace public_channel
+    connection prot_exec umask rlimit io interrupt mem_lock xprocess_query
+    able_create able_priv child_newapp chroot clockset confset cpumode default_timer_tolerance event high_resolution_timer map_fixed mem_add mem_peer mem_phys mem_special mountifs msg_queue power privreg prot_write_and_exec rconstraint rlimit_peer rsrcdbmgr runstate runstate_burst sigev_thread srandom swap trace untrusted_exec xprocess_able xprocess_debug xprocess_mem_read session pgrp schedule spawn_setuid spawn_setgid settypeid
+};
+# Operator shells on this development image may use the test volume.
+allow default qnx6fs_t : channel connect;

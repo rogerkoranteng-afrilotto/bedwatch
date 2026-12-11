@@ -1,0 +1,12 @@
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/9-quiet-camera.sh
+reader is pid 10821670; sensor service SIGSTOP at 15:18:52
+sensor service SIGCONT at 15:18:55
+     pid Arguments
+10821670 camwatch 2 1000 /data/codelab/camwatch.log 
+15:18:53.607 camwatch[10821670] no frame within 1000 ms
+15:18:54.608 camwatch[10821670] no frame within 1000 ms
+15:18:55.609 camwatch[10821670] no frame within 1000 ms
+15:18:55.701 camwatch[10821670] frame 105 640x360 ts=81513314 us px0 B,G,R,A = 64,39,53,255
+15:18:55.737 camwatch[10821670] frame 120 640x360 ts=82513314 us px0 B,G,R,A = 30,44,54,255
+15:18:56.006 camwatch[10821670] frame 135 640x360 ts=83513314 us px0 B,G,R,A = 46,49,42,255
+15:18:56.943 camwatch[10821670] frame 150 640x360 ts=84450268 us px0 B,G,R,A = 44,53,39,255

@@ -1,0 +1,14 @@
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/8-stall-reader.sh
+reader is pid 10674214; SIGSTOP at 23:40:19
+     pid Arguments
+10821670 camwatch 2 1000 /data/codelab/camwatch.log 
+Dec 10 23:40:21.276                   slm.10666016                 high*     0  slm: Component 'camwatch' (pid 10674214) terminated by uncaught signal 9
+slm: Component 'camwatch' (pid 10674214) terminated by uncaught signal 9
+23:40:17.843 camwatch[10674214] frame 75 640x360 ts=80251247 us px0 B,G,R,A = 25,41,40,255
+23:40:18.843 camwatch[10674214] frame 90 640x360 ts=81251247 us px0 B,G,R,A = 57,60,12,255
+23:40:21.278 camwatch[10821670] ham: camwatch-hb, beat every 1000 ms, SIGKILL after 2 missed
+23:40:21.346 camwatch[10821670] camera unit 2 open, waiting for frame pulses
+23:40:21.350 camwatch[10821670] frame 0 640x360 ts=83758302 us px0 B,G,R,A = 19,48,42,255
+23:40:22.351 camwatch[10821670] frame 15 640x360 ts=84758302 us px0 B,G,R,A = 50,40,59,255
+23:40:23.350 camwatch[10821670] frame 30 640x360 ts=85758302 us px0 B,G,R,A = 48,39,62,255
+23:40:24.350 camwatch[10821670] frame 45 640x360 ts=86758302 us px0 B,G,R,A = 59,39,52,255

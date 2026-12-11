@@ -1,0 +1,5 @@
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/11-stop.sh
+     pid Arguments
+     pid Arguments
+$ kill $(cat $BW_VM_DIR/qemu.pid)
+(VM stopped)

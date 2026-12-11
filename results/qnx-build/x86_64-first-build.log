@@ -1,0 +1,612 @@
+-- The C compiler identification is QCC 12.2.0
+-- The CXX compiler identification is QCC 12.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: ~/qnx800/host/linux/x86_64/usr/bin/qcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: ~/qnx800/host/linux/x86_64/usr/bin/q++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- bedwatch: building for QNX x86_64
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build-qnx-x86_64
+[  2%] Building CXX object CMakeFiles/bw_core.dir/src/core/posture.cpp.o
+[  5%] Building CXX object CMakeFiles/bw_core.dir/src/core/protocol.cpp.o
+[  8%] Building CXX object CMakeFiles/bw_core.dir/src/core/callmux.cpp.o
+[ 11%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_bank.cpp.o
+[ 14%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_driver.cpp.o
+[ 17%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_pump.cpp.o
+[ 20%] Building CXX object CMakeFiles/bw_core.dir/src/core/config.cpp.o
+[ 23%] Building CXX object CMakeFiles/bw_core.dir/src/core/clock.cpp.o
+[ 26%] Linking CXX static library libbw_core.a
+[ 26%] Built target bw_core
+[ 29%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/trace.cpp.o
+[ 32%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/pose_engine.cpp.o
+[ 35%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/ipc_qnx.cpp.o
+[ 38%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/rt.cpp.o
+[ 41%] Linking CXX static library libbw_platform.a
+[ 41%] Built target bw_platform
+[ 44%] Building CXX object CMakeFiles/bw-eval.dir/tools/eval_main.cpp.o
+[ 47%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/view_check.cpp.o
+[ 50%] Building CXX object CMakeFiles/bw_vision.dir/src/vision/eye_pipeline.cpp.o
+[ 52%] Linking CXX static library libbw_vision.a
+[ 52%] Built target bw_vision
+[ 55%] Building CXX object CMakeFiles/bw-callmux.dir/src/qnx/callmux_qnx.cpp.o
+[ 58%] Linking CXX executable bw-eval
+[ 58%] Built target bw-eval
+[ 61%] Building CXX object CMakeFiles/bw-nursecall.dir/src/qnx/nursecall_resmgr.cpp.o
+[ 64%] Linking CXX executable bw-callmux
+[ 64%] Built target bw-callmux
+[ 67%] Building CXX object CMakeFiles/bw-eye.dir/src/bin/eye_main.cpp.o
+./src/qnx/nursecall_resmgr.cpp: In function 'int {anonymous}::io_read(resmgr_context_t*, io_read_t*, void*)':
+./src/qnx/nursecall_resmgr.cpp:73:47: error: invalid conversion from 'void*' to 'iofunc_ocb_t*' {aka '_iofunc_ocb*'} [-fpermissive]
+   73 |     int status = iofunc_read_verify(ctp, msg, ocb, nullptr);
+      |                                               ^~~
+      |                                               |
+      |                                               void*
+In file included from ./src/qnx/nursecall_resmgr.cpp:31:
+~/qnx800/target/qnx/usr/include/sys/iofunc.h:529:88: note:   initializing argument 3 of 'int iofunc_read_verify(resmgr_context_t*, io_read_t*, iofunc_ocb_t*, int*)'
+  529 | extern int iofunc_read_verify(resmgr_context_t *__ctp, io_read_t *__msg, iofunc_ocb_t *__ocb, int *__nonblock);
+      |                                                                          ~~~~~~~~~~~~~~^~~~~
+./src/qnx/nursecall_resmgr.cpp:77:9: error: 'void*' is not a pointer-to-object type
+   77 |     if (ocb->offset == 0) {
+      |         ^~~
+./src/qnx/nursecall_resmgr.cpp:81:44: error: 'void*' is not a pointer-to-object type
+   81 |     const size_t off = static_cast<size_t>(ocb->offset);
+      |                                            ^~~
+./src/qnx/nursecall_resmgr.cpp:86:5: error: 'void*' is not a pointer-to-object type
+   86 |     ocb->offset += n;
+      |     ^~~
+./src/qnx/nursecall_resmgr.cpp: In function 'int {anonymous}::io_close_ocb(resmgr_context_t*, void*, void*)':
+./src/qnx/nursecall_resmgr.cpp:92:52: error: invalid conversion from 'void*' to 'iofunc_ocb_t*' {aka '_iofunc_ocb*'} [-fpermissive]
+   92 |     return iofunc_close_ocb_default(ctp, reserved, ocb);
+      |                                                    ^~~
+      |                                                    |
+      |                                                    void*
+~/qnx800/target/qnx/usr/include/sys/iofunc.h:473:94: note:   initializing argument 3 of 'int iofunc_close_ocb_default(resmgr_context_t*, void*, iofunc_ocb_t*)'
+  473 | extern int iofunc_close_ocb_default(resmgr_context_t *__ctp, void *__reserved, iofunc_ocb_t *__ocb);
+      |                                                                                ~~~~~~~~~~~~~~^~~~~
+./src/qnx/nursecall_resmgr.cpp: In function 'int {anonymous}::io_devctl(resmgr_context_t*, io_devctl_t*, void*)':
+./src/qnx/nursecall_resmgr.cpp:96:50: error: invalid conversion from 'void*' to 'iofunc_ocb_t*' {aka '_iofunc_ocb*'} [-fpermissive]
+   96 |     int status = iofunc_devctl_default(ctp, msg, ocb);
+      |                                                  ^~~
+      |                                                  |
+      |                                                  void*
+~/qnx800/target/qnx/usr/include/sys/iofunc.h:474:93: note:   initializing argument 3 of 'int iofunc_devctl_default(resmgr_context_t*, io_devctl_t*, iofunc_ocb_t*)'
+  474 | extern int iofunc_devctl_default(resmgr_context_t *__ctp, io_devctl_t *__msg, iofunc_ocb_t *__ocb);
+      |                                                                               ~~~~~~~~~~~~~~^~~~~
+./src/qnx/nursecall_resmgr.cpp:98:11: error: 'void*' is not a pointer-to-object type
+   98 |     if (!(ocb->ioflag & _IO_FLAG_WR)) return EPERM;  // ctl must be opened for writing
+      |           ^~~
+gmake[2]: *** [CMakeFiles/bw-nursecall.dir/build.make:79: CMakeFiles/bw-nursecall.dir/src/qnx/nursecall_resmgr.cpp.o] Error 1
+gmake[2]: Target 'CMakeFiles/bw-nursecall.dir/build' not remade because of errors.
+gmake[1]: *** [CMakeFiles/Makefile2:306: CMakeFiles/bw-nursecall.dir/all] Error 2
+[ 70%] Building CXX object CMakeFiles/bw-board.dir/src/board/board_main.cpp.o
+[ 73%] Building CXX object CMakeFiles/bw-eye.dir/src/vision/capture_file.cpp.o
+[ 76%] Building CXX object CMakeFiles/bw-board.dir/src/board/draw.cpp.o
+[ 79%] Building CXX object CMakeFiles/bw-eye.dir/src/qnx/capture_camapi.cpp.o
+./src/qnx/capture_camapi.cpp:11:10: fatal error: camera/camera_api.h: No such file or directory
+   11 | #include <camera/camera_api.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/bw-eye.dir/build.make:107: CMakeFiles/bw-eye.dir/src/qnx/capture_camapi.cpp.o] Error 1
+[ 82%] Building CXX object CMakeFiles/bw-eye.dir/src/qnx/eye_os_qnx.cpp.o
+[ 85%] Building CXX object CMakeFiles/bw-board.dir/src/board/font.cpp.o
+gmake[2]: Target 'CMakeFiles/bw-eye.dir/build' not remade because of errors.
+gmake[1]: *** [CMakeFiles/Makefile2:340: CMakeFiles/bw-eye.dir/all] Error 2
+[ 88%] Building CXX object CMakeFiles/bw-track.dir/tools/track_main.cpp.o
+[ 91%] Linking CXX executable bw-track
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstbase-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstreamer-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgobject-2.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libglib-2.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstapp-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstriff-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstpbutils-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstvideo-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libgstaudio-1.0.so.0, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libavcodec.so.62, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libavformat.so.62, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libavutil.so.60, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libswscale.so.9, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libc++.so.1, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libc++abi.so.1, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libz.so.1, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libopenjp2.so.7, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libtbb.so.12, needed by ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: warning: libicudata.so.76, needed by ~/qnx-sysroot-x86_64/usr/lib/libicuuc.so.76, not found (try using -rpath or -rpath-link)
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: CMakeFiles/bw-track.dir/tools/track_main.cpp.o: in function `main':
+./tools/track_main.cpp:47:(.text.startup+0x2c2): undefined reference to `cv::VideoCapture::VideoCapture(std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char> > const&, int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::replace(unsigned long, unsigned long, char const*, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::regex_error::regex_error(std::__1::regex_constants::error_type)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_alloc_context@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_free'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_query_new_duration'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_sample_get_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_parse_launch'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_value_unset'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_set_simple'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::notify_waiters(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::xsputn(char const*, long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::~basic_ostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::thread::hardware_concurrency()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_setup_decoder'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__shared_weak_count::__get_deleter(std::type_info const&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_ostream<char, std::__1::char_traits<char> >::~basic_ostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::replace(unsigned long, unsigned long, char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_get_static_pad'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_set_emit_signals'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_find_input_format@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bus_timed_pop_filtered'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `sws_freeContext@LIBSWSCALE_9'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::mutex::~mutex()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::runtime_error::runtime_error(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ios<char, std::__1::char_traits<char> >::~basic_ios()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_deinit'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_iterator_next'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_frame_unref@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_max_length() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_query_position'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_get_mov_video_tags@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_object_unref'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_image_fill_arrays@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_packet_free@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_encoding_video_profile_new'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_get_hw_frames_parameters@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__shared_weak_count::__release_weak()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__match_any_but_newline<char>::__exec(std::__1::__state<char>&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::mutex::lock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_structure_remove_field'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::terminate(tbb::detail::d1::task_arena_base&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_structure_get_name'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_src_end_of_stream'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::locale::locale()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::__parent_path() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_init_packet@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_make_from_uri'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_codec_iterate@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_main_loop_quit'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_set_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_object_get_name'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::~basic_string()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_packet_unref@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__shared_mutex_base::lock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_default_create'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_packet_alloc@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwdevice_get_type_name@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_transfer_data@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_is_missing_plugin_message'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_new_stream@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<wchar_t, std::__1::char_traits<wchar_t>, std::__1::allocator<wchar_t> >::~basic_string()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `VTT for std::__1::basic_istringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_object_unref'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::__compare(std::__1::basic_string_view<char, std::__1::char_traits<char> >) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_strings_internal.so.2508.0.0: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::~basic_streambuf()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_freep@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_try_pull_sample'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avio_close@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_kernel_timeout_internal.so.2508.0.0: undefined reference to `std::__1::chrono::system_clock::from_time_t(long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_buffer_unmap'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::~basic_ostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_strdup'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_clear_error'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_find_decoder_by_name@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_get_max_buffers'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_malloc@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::seekg(std::__1::fpos<_Mbstatet>)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(unsigned long&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bin_add_many'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_write_trailer@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::sentry::sentry(std::__1::basic_istream<char, std::__1::char_traits<char> >&, bool)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_video_info_from_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_fixate'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::imbue(std::__1::locale const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__get_classname(char const*, bool)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::mutex::unlock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libflatbuffers.so.25.12.19: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::insert(unsigned long, unsigned long, char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_pix_fmt_to_codec_tag@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(short)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_free_context@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_set_seek_function'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::operator=(char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bus_pop'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::codecvt<wchar_t, char, _Mbstatet>::~codecvt()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::logic_error::logic_error(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_src_push_buffer'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libprotobuf.so.31: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::at(unsigned long) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(int&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_structure_get_int'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__shared_mutex_base::lock_shared()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::stof(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_send_packet@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_iterator_resync'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_src_set_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgproc.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::insert(unsigned long, char const*, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `non-virtual thunk to std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::bad_function_call::~bad_function_call()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_get_structure'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::~basic_istream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_free@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_display_rotation_get@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__throw_system_error(int, char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_set_skip_function'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::recursive_mutex::unlock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::spawn(tbb::detail::d1::task&, tbb::detail::d1::task_group_context&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ios_base::clear(unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::runtime_error::runtime_error(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::read(char*, long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `vtable for std::__1::bad_function_call'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ios_base::swap(std::__1::ios_base&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `vtable for std::__1::basic_ostream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_descriptor_get_by_name@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_guess_frame_rate@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::underflow()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::numpunct<char>::id'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<wchar_t, std::__1::char_traits<wchar_t>, std::__1::allocator<wchar_t> >::resize(unsigned long, wchar_t)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_structure_get_fraction'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_main_loop_new'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_opt_set@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ios_base::init(void*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_free@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwdevice_find_type_by_name@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::assign(char const*, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::initialize(tbb::detail::d1::task_arena_base&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::thread::~thread()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::showmanyc()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_video_frame_unmap'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_write_frame@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::__root_directory() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_out(_Mbstatet&, wchar_t const*, wchar_t const*, wchar_t const*&, char*, char*, char*&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::uflow()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::operator=(std::__1::locale const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::write(char const*, long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_network_init@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::regex_error::~regex_error()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_buffer_ref@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::is_group_execution_cancelled(tbb::detail::d1::task_group_context&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_get_picture_type_char@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_streambuf<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_read_frame@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_set_default_encoder_parameters'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avio_open@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_alloc@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_frame_alloc@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_parameters_from_context@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::codecvt<wchar_t, char, _Mbstatet>::codecvt(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(bool)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::to_string(unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::initialize(tbb::detail::d1::task_group_context&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::name() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::to_string(float)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(float)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `typeinfo for std::__1::bad_function_call'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::reserve(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnx.so: undefined reference to `std::__1::stol(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*, int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_default_get_format@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `GST_CAT_DEFAULT'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > std::__1::operator+<char, std::__1::char_traits<char>, std::__1::allocator<char> >(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bin_iterate_recurse'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_log_internal_message.so.2508.0.0: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::sync()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::classic()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_new_simple'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(bool&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_get_buffer@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_message_parse_state_changed'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_send_packet@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(void const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_missing_plugin_message_get_description'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::__file_size(std::__1::__fs::filesystem::path const&, std::__1::error_code*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::mutex::~mutex()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_unshift(_Mbstatet&, char*, char*, char*&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::append(char const*, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_pull_sample'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_ofstream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_factory_make'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_debug_bin_to_dot_file'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_get_hw_config@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(float&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_close_input@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_pad_peer_query_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_debug_log'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_packet_side_data_get@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_open2@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_pad_link'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_get_size'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_find_encoder@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_end_compress'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_istream<char, std::__1::char_traits<char> >::~basic_istream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bin_iterate_elements'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `VTT for std::__1::basic_ifstream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_codec_is_decoder@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `typeinfo for std::__1::__codecvt_utf8<wchar_t>'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_dict_free@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_can_intersect'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libflatbuffers.so.25.12.19: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(std::__1::basic_streambuf<char, std::__1::char_traits<char> >*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libre2.so.11: undefined reference to `void std::__1::__sort<std::__1::__less<char, char>&, char*>(char*, char*, std::__1::__less<char, char>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::thread::join()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::put(char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_filebuf<char, std::__1::char_traits<char> >::open(char const*, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_set_default_decoder_parameters'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_time_zone.so.2508.0.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::basic_string(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long, unsigned long, std::__1::allocator<char> const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwdevice_ctx_create_derived@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `non-virtual thunk to std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__shared_mutex_base::unlock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_log_internal_message.so.2508.0.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(unsigned long long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<unsigned short, unsigned short>&, unsigned short*>(unsigned short*, unsigned short*, std::__1::__less<unsigned short, unsigned short>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_mini_object_unref'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(unsigned int&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_src_set_stream_type'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::__weakly_canonical(std::__1::__fs::filesystem::path const&, std::__1::error_code*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_object_get'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_codec_is_encoder@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_structure_get_string'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_set_max_buffers'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_version'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_alloc_context3@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char> >::str() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwdevice_ctx_create@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::insert(unsigned long, char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<short, short>&, short*>(short*, short*, std::__1::__less<short, short>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_get_riff_video_tags@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_pad_get_current_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_create_default_file_stream'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::lexically_normal() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::iterator::__increment()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ofstream<char, std::__1::char_traits<char> >::open(char const*, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ctype<char>::id'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::condition_variable::notify_all()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::begin() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bus_have_pending'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::stoll(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*, int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_encoding_container_profile_new'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_object_set'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_buffer_map'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_pipeline_new'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<unsigned char, unsigned char>&, unsigned char*>(unsigned char*, unsigned char*, std::__1::__less<unsigned char, unsigned char>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avio_alloc_context@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_object_ref'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_buffer_unref@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_frame_get_buffer@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_guess_sample_aspect_ratio@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_encode'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::__next_prime(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `typeinfo for std::__1::basic_streambuf<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_value_get_object'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_log_internal_message.so.2508.0.0: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::overflow(int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::~basic_istream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `compressBound@ZLIB_1.2.0'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::__grow_by(unsigned long, unsigned long, unsigned long, unsigned long, unsigned long, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::~basic_istream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `typeinfo for std::__1::basic_istream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `_gst_caps_type'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_log_get_level@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_get_by_name@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `VTT for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_destroy_codec'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_dict_set@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_set_error_handler'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `_gst_fraction_type'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `sws_scale@LIBSWSCALE_9'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::sentry::sentry(std::__1::basic_ostream<char, std::__1::char_traits<char> >&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_sub_q@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_sample_get_buffer'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_query_parse_duration'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_create_decompress'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::allocate(tbb::detail::d1::small_object_pool*&, unsigned long, tbb::detail::d1::execution_data const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_parameters_copy@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_image_get_buffer_size@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_get_state'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::push_back(char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `VTT for std::__1::basic_ofstream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_object_ref_sink'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_type_check_instance_is_a'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_mallocz@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_ifstream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_encoding() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_set_state'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::condition_variable::notify_one()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::chrono::system_clock::to_time_t(std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000l> > > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::condition_variable::~condition_variable()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::append(unsigned long, char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::recursive_mutex::~recursive_mutex()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::__hash_memory(void const*, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_find_best_stream@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_synchronization.so.2508.0.0: undefined reference to `std::__1::condition_variable::__do_timed_wait(std::__1::unique_lock<std::__1::mutex>&, std::__1::chrono::time_point<std::__1::chrono::system_clock, std::__1::chrono::duration<long long, std::__1::ratio<1l, 1000000000l> > >)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_free_context@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::rfind(char, unsigned long) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_codec_get_tag@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__shared_weak_count::~__shared_weak_count()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__get_collation_name(char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_constraints_free@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_ostream<char, std::__1::char_traits<char> >::~basic_ostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::seekpos(std::__1::fpos<_Mbstatet>, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_receive_packet@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_destroy'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_seek_simple'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_filename_to_uri'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::execute(tbb::detail::d1::task_arena_base&, tbb::detail::d1::delegate_base&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::flush()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_type_name'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::seekoff(long long, std::__1::ios_base::seekdir, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::xsgetn(char*, long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `typeinfo for std::__1::regex_error'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_signal_connect_data'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_ostringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_set_read_function'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_encoding_container_profile_add_profile'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__thread_struct::~__thread_struct()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ios_base::getloc() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_setup_encoder'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::locale(std::__1::locale const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_init_check'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_get_type'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::chrono::steady_clock::now()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::erase(unsigned long, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_audio_info_from_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::__filename() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_ctx_alloc@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_decode'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_always_noconv() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_set_user_data_length'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_length(_Mbstatet&, char const*, char const*, unsigned long) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::to_string(int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::to_string(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libabsl_time_zone.so.2508.0.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::append(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_receive_packet@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwdevice_get_hwframe_constraints@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_frame_free@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_video_frame_map'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_filebuf<char, std::__1::char_traits<char> >::basic_filebuf()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::clog'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_get_pix_fmt_name@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<double, double>&, double*>(double*, double*, std::__1::__less<double, double>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_stream_set_user_data'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(long long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_filebuf<char, std::__1::char_traits<char> >::close()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__shared_mutex_base::unlock_shared()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_send_frame@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::sentry::~sentry()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::seekg(long long, std::__1::ios_base::seekdir)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::compare(char const*) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `void std::__1::__sort<std::__1::__less<unsigned long, unsigned long>&, unsigned long*>(unsigned long*, unsigned long*, std::__1::__less<unsigned long, unsigned long>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_link_many'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::compare(unsigned long, unsigned long, char const*) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::end() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::chrono::system_clock::now()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgproc.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<int, int>&, int*>(int*, int*, std::__1::__less<int, int>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_mini_object_make_writable'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `sws_getContext@LIBSWSCALE_9'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_seek_frame@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_message_parse_error'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__shared_mutex_base::__shared_mutex_base()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::locale::use_facet(std::__1::locale::id&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_write_header@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `typeinfo for std::__1::basic_ostream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_buffer_new_allocate'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `typeinfo for std::__1::basic_iostream<char, std::__1::char_traits<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_main_loop_unref'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_find_decoder@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::destroy(tbb::detail::d1::task_group_context&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_image_destroy'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_dict_parse_string@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::collate<char>::id'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `void std::__1::__sort<std::__1::__less<long, long>&, long*>(long*, long*, std::__1::__less<long, long>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_message_parse_stream_status'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_caps_from_string'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_ofstream<char, std::__1::char_traits<char> >::open(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_get_bus'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::ios_base::__set_badbit_and_consider_rethrow()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::cerr'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::assign(char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::pbackfail(int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__call_once(unsigned long volatile&, void*, void (*)(void*))'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `_gst_message_type'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::__status(std::__1::__fs::filesystem::path const&, std::__1::error_code*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libicuuc.so.76: undefined reference to `icudt76_dat'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::stod(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::locale::~locale()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_src_set_size'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char> >::operator=(std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char> >&&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_uri_is_valid'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_parameters_to_context@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_link'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_filebuf<char, std::__1::char_traits<char> >::~basic_filebuf()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_bin_iterate_sources'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_strerror@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::condition_variable::wait(std::__1::unique_lock<std::__1::mutex>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_ctx_create_derived@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::ctype<wchar_t>::id'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::allocate(tbb::detail::d1::small_object_pool*&, unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_log_set_level@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_string<wchar_t, std::__1::char_traits<wchar_t>, std::__1::allocator<wchar_t> >::reserve(unsigned long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_app_sink_is_eos'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::max_concurrency(tbb::detail::d1::task_arena_base const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::tellg()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::execution_slot(tbb::detail::d1::execution_data const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_bsf_init@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::cout'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::ios_base::imbue(std::__1::locale const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(double)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::logic_error::logic_error(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_open_input@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::stoull(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*, int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_set_warning_handler'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ifstream<char, std::__1::char_traits<char> >::open(char const*, unsigned int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_get_name@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__thread_local_data()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_rescale_q@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::~basic_ostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `sws_getCachedContext@LIBSWSCALE_9'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::operator=(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_hwframe_ctx_init@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `std::__1::basic_istream<char, std::__1::char_traits<char> >::operator>>(double&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_flush_buffers@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::locale(char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `VTT for std::__1::basic_ostringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::append(char const*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_riff_create_video_caps'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::deallocate(tbb::detail::d1::small_object_pool&, void*, unsigned long, tbb::detail::d1::execution_data const&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_create_compress'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::recursive_mutex::lock()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avformat_find_stream_info@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::__thread_struct::__thread_struct()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__codecvt_utf8<wchar_t>::do_in(_Mbstatet&, char const*, char const*, char const*&, wchar_t*, wchar_t*, wchar_t*&) const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_image_create'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `_gst_debug_min'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_iterator_foreach'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::path::__extension() const'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `typeinfo for std::__1::__shared_weak_count'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `g_main_loop_run'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `avcodec_receive_frame@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::basic_streambuf<char, std::__1::char_traits<char> >::setbuf(char*, long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_codec_get_id@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::locale::facet::__on_zero_shared()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<signed char, signed char>&, signed char*>(signed char*, signed char*, std::__1::__less<signed char, signed char>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(unsigned short)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_factory_find'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::to_string(long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_element_query'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_iostream<char, std::__1::char_traits<char> >::~basic_iostream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> >::resize(unsigned long, char)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `vtable for std::__1::basic_istringstream<char, std::__1::char_traits<char>, std::__1::allocator<char> >'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_uri_get_protocol'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::basic_ostream<char, std::__1::char_traits<char> >::operator<<(long)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_base_sink_set_sync'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_read_header'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_imgcodecs.so.4.12.0: undefined reference to `opj_start_compress'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_guess_format@LIBAVFORMAT_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_iterator_free'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `void std::__1::__sort<std::__1::__less<float, float>&, float*>(float*, float*, std::__1::__less<float, float>&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::__fs::filesystem::__absolute(std::__1::__fs::filesystem::path const&, std::__1::error_code*)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libonnxruntime.so: undefined reference to `std::__1::stoi(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, unsigned long*, int)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `std::__1::recursive_mutex::recursive_mutex()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `tbb::detail::r1::execute_and_wait(tbb::detail::d1::task&, tbb::detail::d1::task_group_context&, tbb::detail::d1::wait_context&, tbb::detail::d1::task_group_context&)'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_core.so.4.12.0: undefined reference to `virtual thunk to std::__1::basic_istream<char, std::__1::char_traits<char> >::~basic_istream()'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_packet_rescale_ts@LIBAVCODEC_62'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_dict_get@LIBAVUTIL_60'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `gst_mini_object_is_writable'
+~/qnx800/host/linux/x86_64/usr/bin/x86_64-pc-nto-qnx8.0.0-ld: ~/qnx-sysroot-x86_64/usr/lib/libopencv_videoio.so.4.12.0: undefined reference to `av_log_set_callback@LIBAVUTIL_60'
+gmake[2]: *** [CMakeFiles/bw-track.dir/build.make:107: bw-track] Error 1
+gmake[2]: Target 'CMakeFiles/bw-track.dir/build' not remade because of errors.
+gmake[1]: *** [CMakeFiles/Makefile2:208: CMakeFiles/bw-track.dir/all] Error 2
+[ 94%] Linking CXX executable bw-board
+[ 94%] Built target bw-board
+gmake[1]: Target 'all' not remade because of errors.
+gmake: *** [Makefile:91: all] Error 2
+gmake: Target 'default_target' not remade because of errors.

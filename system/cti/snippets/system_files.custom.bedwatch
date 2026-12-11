@@ -1,0 +1,18 @@
+bin/bw-eye=bedwatch/bin/bw-eye
+bin/bw-callmux=bedwatch/bin/bw-callmux
+bin/bw-contacts=bedwatch/bin/bw-contacts
+bin/bw-nursecall=bedwatch/bin/bw-nursecall
+bin/bw-board=bedwatch/bin/bw-board
+[perms=0755] bin/bw-ham=bedwatch/bin/bw-ham
+[type=dir dperms=755] etc/bedwatch
+[perms=0644] etc/bedwatch/ward.conf=bedwatch/etc/bedwatch/ward.conf
+[perms=0644] etc/bedwatch/thresholds.conf=bedwatch/etc/bedwatch/thresholds.conf
+[type=dir dperms=755] share/bedwatch/models
+[perms=0644] share/bedwatch/models/yolox_tiny.onnx=bedwatch/models/yolox_tiny.onnx
+[perms=0644] share/bedwatch/models/rtmpose-t-body7.onnx=bedwatch/models/rtmpose-t-body7.onnx
+[type=dir dperms=755] share/bedwatch/fonts
+[perms=0644] share/bedwatch/fonts/RedHatDisplay-Bold.ttf=bedwatch/fonts/RedHatDisplay-Bold.ttf
+[perms=0644] share/bedwatch/fonts/RedHatDisplay-Black.ttf=bedwatch/fonts/RedHatDisplay-Black.ttf
+[perms=0644] share/bedwatch/fonts/RedHatText-Regular.ttf=bedwatch/fonts/RedHatText-Regular.ttf
+[perms=0644] share/bedwatch/fonts/RedHatText-Medium.ttf=bedwatch/fonts/RedHatText-Medium.ttf
+[perms=0644] share/bedwatch/fonts/RedHatMono-Medium.ttf=bedwatch/fonts/RedHatMono-Medium.ttf

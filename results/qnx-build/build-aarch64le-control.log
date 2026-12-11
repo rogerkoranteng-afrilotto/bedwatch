@@ -1,0 +1,37 @@
+## 2026-12-11T09:46:49Z aarch64le control toolchain=cmake/nto-aarch64le-qcc.cmake
+-- bedwatch: building the QNX control processes for aarch64
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./build-qnx-aarch64le-control
+[  8%] Building CXX object CMakeFiles/bw_core.dir/src/core/protocol.cpp.o
+[  8%] Building CXX object CMakeFiles/bw_core.dir/src/core/posture.cpp.o
+[ 12%] Building CXX object CMakeFiles/bw_core.dir/src/core/callmux.cpp.o
+[ 16%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_bank.cpp.o
+[ 20%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_driver.cpp.o
+[ 24%] Building CXX object CMakeFiles/bw_core.dir/src/core/relay_pump.cpp.o
+[ 28%] Building CXX object CMakeFiles/bw_core.dir/src/core/config.cpp.o
+[ 32%] Building CXX object CMakeFiles/bw_core.dir/src/core/clock.cpp.o
+[ 36%] Linking CXX static library libbw_core.a
+[ 36%] Built target bw_core
+[ 40%] Building CXX object CMakeFiles/bw-eval.dir/tools/eval_main.cpp.o
+[ 44%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/trace.cpp.o
+[ 48%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/eye_link_qnx.cpp.o
+[ 52%] Building CXX object CMakeFiles/bw_platform.dir/src/qnx/rt.cpp.o
+[ 56%] Linking CXX static library libbw_platform.a
+[ 56%] Built target bw_platform
+[ 60%] Building CXX object CMakeFiles/bw-callmux.dir/src/qnx/callmux_qnx.cpp.o
+[ 64%] Linking CXX executable bw-callmux
+[ 64%] Built target bw-callmux
+[ 68%] Building CXX object CMakeFiles/bw-nursecall.dir/src/qnx/nursecall_resmgr.cpp.o
+[ 72%] Linking CXX executable bw-eval
+[ 72%] Built target bw-eval
+[ 76%] Building CXX object CMakeFiles/bw-contacts.dir/src/qnx/contacts_stub.cpp.o
+[ 80%] Linking CXX executable bw-contacts
+[ 80%] Built target bw-contacts
+[ 84%] Building CXX object CMakeFiles/bw-board.dir/src/board/board_main.cpp.o
+[ 88%] Linking CXX executable bw-nursecall
+[ 88%] Built target bw-nursecall
+[ 92%] Building CXX object CMakeFiles/bw-board.dir/src/board/paint.cpp.o
+[ 96%] Building CXX object CMakeFiles/bw-board.dir/src/board/glyphs.cpp.o
+[100%] Linking CXX executable bw-board
+[100%] Built target bw-board

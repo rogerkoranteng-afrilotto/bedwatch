@@ -1,0 +1,7 @@
+note: a login (uid 1000) spins all four CPUs at FIFO 19, the most it may, for 14 s
+note: once its spinners are up, bed 2's camera process hangs (root freezes it from 74f)
+bg-root: BW_SNAP=0 on -p 74f sh /data/bedwatch/qsti_attack_new_call.sh </dev/null >/dev/shmem/anc.out 2>&1
+wait: 10
+bg-user: on -p 19f /data/bedwatch/bin/bw-hog 14 4
+wait: 18
+root: grep -v '^Dec' /dev/shmem/anc.out

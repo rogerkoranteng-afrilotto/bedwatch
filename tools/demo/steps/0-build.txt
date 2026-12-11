@@ -1,0 +1,5 @@
+note: a fresh clone, cross-compiled with the QNX SDP 8.0 toolchain (qcc / q++ for x86_64 and aarch64le)
+host: git log --oneline -1
+host: source ~/qnx800/qnxsdp-env.sh >/dev/null && qcc -V 2>&1 | sed -n '2,3p'
+host: tools/build_qnx.sh x86_64 aarch64le
+host: file build-qnx-x86_64-eye/bw-eye build-qnx-aarch64le-eye/bw-eye | cut -d, -f1,2,5

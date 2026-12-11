@@ -1,0 +1,32 @@
+{
+  "label": "host Linux, 22 cores, 4 eyes + 16 busy-loop processes, 40 s, not QNX",
+  "source": "host trace CSV",
+  "capture_to_aggregator": {
+    "n": 1673,
+    "median_ms": 46.99,
+    "p95_ms": 385.27,
+    "p99_ms": 535.87,
+    "max_ms": 961.5
+  },
+  "capture_to_contact_closed": {
+    "n": 8,
+    "median_ms": 26.2,
+    "p95_ms": 89.14,
+    "p99_ms": 89.14,
+    "max_ms": 89.14
+  },
+  "message_pass": {
+    "n": 1673,
+    "median_ms": 0.04,
+    "p95_ms": 0.44,
+    "p99_ms": 0.97,
+    "max_ms": 5.49
+  },
+  "command_to_contact": {
+    "n": 8,
+    "median_ms": 0.03,
+    "p95_ms": 0.94,
+    "p99_ms": 0.94,
+    "max_ms": 0.94
+  }
+}

@@ -1,0 +1,2 @@
+note: bed 2 in the ward log, from the freeze: silent for 1 s, contact and line closed, HAM's SIGKILL, SLM's restart, the eye back and sealed
+root: slog2info | grep -E 'bw_callmux|bw_nursecall|bw_contacts|bw_eye2|slm' | grep -E 'bed 2|contact 2|line 2|bw-eye2|sealed' | awk '$3 >= "11:38:06" && $3 <= "11:38:23"' | grep -v -E 'camapi|warmed' | cut -c8-19,62-

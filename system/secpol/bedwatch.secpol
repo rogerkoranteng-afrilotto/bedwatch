@@ -1,0 +1,78 @@
+# bedwatch security policy (QNX 8.0 secpol language).
+# https://www.qnx.com/developers/docs/8.0/com.qnx.doc.security.system/topic/manual/secpol_language.html
+#
+# What it enforces, structurally rather than by promise:
+#   * only the eye (bw_eye_t) can connect to the camera service;
+#   * the eye, once it has loaded its models, switches to bw_eye_sealed_t
+#     (secpol_transition_type(NULL, "sealed", 0) in src/qnx/eye_os_qnx.cpp),
+#     which may connect to the aggregator, logging and HAM and to nothing that
+#     serves a filesystem: no process that ever holds a frame can store one;
+#   * only the aggregator can drive /dev/nursecall/ctl; the board can read
+#     /dev/nursecall/status and talk to the aggregator, nothing else.
+#
+# Merge into the image's policy and compile on the host:
+#   secpolcompile -m -o secpol.bin image-policy.txt bedwatch.secpol   (-m: mutable, development)
+# TODO(target): the type names of system services below (sensor_t, slogger2_t,
+# the filesystem types, screen_t) differ between images. Boot once with
+# secpolgenerate and read /dev/secpolgenerate/policy, then fix the names here.
+# bw_ham_t is ours: SLM starts HAM in it (system/slm/bedwatch.slm.xml).
+
+attribute bw_any;
+type bw_nursecall_t, bw_any;
+type bw_callmux_t, bw_any;
+type bw_eye_t, bw_any;
+type bw_eye_sealed_t, bw_any;
+type bw_board_t, bw_any;
+type bw_ham_t, bw_any;
+type bw_contacts_t, bw_any;
+
+derive_type bw_eye_t sealed bw_eye_sealed_t;
+
+# Who may register which path. Registering a path needs the privileged
+# "pathspace" ability (resmgr_attach(), and name_attach() of a protected name);
+# both servers run non-root, so it is granted below.
+allow_attach bw_nursecall_t /dev/nursecall/ctl;
+allow_attach bw_nursecall_t /dev/nursecall/status;
+# The path form for a name_attach() name: /dev/name/local/<name> (worked on the
+# QEMU target with this policy pushed; bw-callmux ran non-root in its type).
+allow_attach bw_callmux_t /dev/name/local/bedwatch-callmux;
+# The contact lines (bw-contacts, one path per bed of the 4-bed ward).
+allow_attach bw_contacts_t { /dev/bw-contacts/1 /dev/bw-contacts/2 /dev/bw-contacts/3 /dev/bw-contacts/4 };
+
+# Message paths.
+allow { bw_eye_t bw_eye_sealed_t bw_board_t } bw_callmux_t : channel connect;
+allow bw_callmux_t bw_nursecall_t : channel connect;
+allow bw_board_t bw_nursecall_t : channel connect;      # status only: ctl is 0600 owned by uid 1201
+allow bw_nursecall_t bw_contacts_t : channel connect;   # the relay drives the lines; writes need uid 1200
+
+# The camera: the eye and nothing else.
+allow { bw_eye_t bw_eye_sealed_t } sensor_t : channel connect;
+
+# Logging and supervision. The eye attaches itself to HAM and heartbeats it,
+# sealed or not. HAM does not connect to the eye: it signals it (SIGKILL on a
+# missed heartbeat): it runs as root and is granted "signal" (sending a signal
+# to a process with another uid) explicitly rather than relying on root defaults.
+# TODO(target): check HAM's full ability set with secpolgenerate.
+allow bw_any slogger2_t : channel connect;
+allow { bw_eye_t bw_eye_sealed_t } bw_ham_t : channel connect;
+allow bw_ham_t self : ability { signal };
+
+# Storage. Everyone but the sealed eye may read its config/models/fonts.
+allow { bw_nursecall_t bw_callmux_t bw_eye_t bw_board_t } { qnx6fs_t } : channel connect;
+# (no rule for bw_eye_sealed_t, deliberately)
+
+# The board draws through QNX Screen.
+allow bw_board_t screen_t : channel connect;
+
+# Priorities: the relay (72, watchdog 73) and the aggregator (70, relay driver 71) run above 63,
+# the most an unprivileged process may take on QNX by default, so a user
+# program spinning at FIFO 63 cannot freeze them (measured on the QEMU target).
+# pathspace: both register a path while running as a non-root uid.
+allow bw_nursecall_t self : ability { nonroot priority:1-73 pathspace };
+allow bw_callmux_t self : ability { nonroot priority:1-71 pathspace };   # 71: its relay-driver thread
+allow bw_contacts_t self : ability { nonroot priority:1-72 pathspace };
+allow { bw_eye_t bw_eye_sealed_t } self : ability { nonroot priority:1-22 };
+# The board at 21: above the procnto -P 20 cap, so a login spinning at the top
+# of its band (19) cannot freeze the nurse's screen; below the eyes (22).
+allow bw_board_t self : ability { nonroot priority:1-21 };
+allow bw_eye_t self : ability { nonroot settypeid:bw_eye_sealed_t };

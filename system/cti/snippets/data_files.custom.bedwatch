@@ -1,0 +1,5 @@
+[uid=521 gid=521] share/sensor/bedwatch-bed1.mov=data/share/sensor/bedwatch-bed1.mov
+[type=dir uid=0 gid=0 dperms=0755] share/bedwatch/clips
+[perms=0644] share/bedwatch/clips/S2-ADL-16.mp4=bedwatch/clips/S2-ADL-16.mp4
+[perms=0644] share/bedwatch/clips/S3-Fall-18.mp4=bedwatch/clips/S3-Fall-18.mp4
+[perms=0644] share/bedwatch/clips/S4-ADL-04.mp4=bedwatch/clips/S4-ADL-04.mp4

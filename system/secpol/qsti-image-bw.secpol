@@ -1,0 +1,7 @@
+# Declarations of the image's own system types that bedwatch.secpol refers to.
+# Only for compiling bedwatch.secpol on its own (tools/ward_policy_audit.sh); in a
+# real image these come from the image policy and this file is left out.
+type sensor_t;
+type slogger2_t;
+type qnx6fs_t;
+type screen_t;

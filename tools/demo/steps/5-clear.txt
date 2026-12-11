@@ -1,0 +1,3 @@
+note: the nurse clears bed 2 from the board; only that contact opens
+root: cat /dev/nursecall/status
+root: sh /data/bedwatch/qsti_clear_call.sh 2 /tmp/bw-clear >/dev/null; cat /tmp/bw-clear/status-after.txt

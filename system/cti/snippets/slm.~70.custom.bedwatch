@@ -1,0 +1,117 @@
+<!-- slm.~70.custom.bedwatch: bedwatch components, generated from system/slm/bedwatch.slm.xml
+     by tools/slm_to_cti.py; edit the xml, not this file. -->
+
+  <!-- The contact lines a ward nurse-call system reads, one per bed: bw-contacts
+       stands in for the relay board's GPIO lines (cat /dev/bw-contacts/<bed>). -->
+  <SLM:component name="bw-contacts">
+    <SLM:command>/system/bin/bw-contacts</SLM:command>
+    <SLM:args>-n 4 -u 1200</SLM:args>
+    <SLM:user>1204:1204</SLM:user>
+    <SLM:type>bw_contacts_t</SLM:type>
+    <SLM:priority>72f</SLM:priority>
+    <SLM:waitfor wait="pathname" polltime="50:5000">/dev/bw-contacts/4</SLM:waitfor>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-nursecall">
+    <SLM:command>/system/bin/bw-nursecall</SLM:command>
+    <SLM:args>-n 4 -w 500 -g 5000 -u 1201 -o /dev/bw-contacts/%d</SLM:args>
+    <SLM:user>1200:1200</SLM:user>
+    <SLM:type>bw_nursecall_t</SLM:type>
+    <SLM:priority>72f</SLM:priority>
+    <SLM:waitfor wait="pathname" polltime="50:5000">/dev/nursecall/ctl</SLM:waitfor>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-callmux">
+    <SLM:depend>bw-nursecall</SLM:depend>
+    <SLM:command>/system/bin/bw-callmux</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -B 1203</SLM:args>
+    <SLM:user>1201:1200</SLM:user>
+    <SLM:type>bw_callmux_t</SLM:type>
+    <SLM:priority>70f</SLM:priority>
+    <SLM:waitfor wait="pathname" polltime="50:5000">/dev/name/local/bedwatch-callmux</SLM:waitfor>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <!-- HAM only watches heartbeats: each eye attaches itself (ham_attach_self) and
+       asks HAM to SIGKILL it if two 1 s beats in a row are missed
+       (ham_action_notify_signal). HAM starts nothing; SLM restarts the dead eye.
+       HAM runs as root in its own type so the policy can name it.
+       HAM must run in group 521 with umask 007 (system/bin/bw-ham): the eyes open
+       /proc/ham/.ctl and HAM's per-entity heartbeat object read-write, and both are
+       created from HAM's gid and umask (measured on the QEMU target). -->
+  <SLM:component name="bw-ham">
+    <SLM:command>/system/bin/bw-ham</SLM:command>
+    <SLM:args>/proc/boot/ham</SLM:args>
+    <SLM:user>0:521</SLM:user>
+    <SLM:type>bw_ham_t</SLM:type>
+    <SLM:waitfor wait="pathname" polltime="50:5000">/proc/ham</SLM:waitfor>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <!-- One component per bed. SLM starts each eye as uid 1202 in type bw_eye_t and
+       restarts it whenever it ends: per the slm docs every termination that is not
+       an slmctl stop, a dependency stop or an expected waitfor exit code counts as
+       abnormal. Replay beds loop their clip (loop = yes in ward.conf), so they do
+       not end. The dependency on bw-callmux is stateless: it only orders start-up.
+       With the default (session) dependency SLM stopped and restarted all four
+       eyes whenever the aggregator restarted (seen on the QEMU target); an eye
+       reconnects by itself, and the aggregator adopts every call the relay shows. -->
+  <SLM:component name="bw-eye1">
+    <SLM:depend state="stateless">bw-callmux</SLM:depend>
+    <SLM:depend>bw-ham</SLM:depend>
+    <SLM:command>/system/bin/bw-eye</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -b 1 -m /system/share/bedwatch/models -p 22</SLM:args>
+    <SLM:user>1202:521</SLM:user>
+    <SLM:type>bw_eye_t</SLM:type>
+    <SLM:priority>22f</SLM:priority>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-eye2">
+    <SLM:depend state="stateless">bw-callmux</SLM:depend>
+    <SLM:depend>bw-ham</SLM:depend>
+    <SLM:command>/system/bin/bw-eye</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -b 2 -m /system/share/bedwatch/models -p 22</SLM:args>
+    <SLM:user>1202:521</SLM:user>
+    <SLM:type>bw_eye_t</SLM:type>
+    <SLM:priority>22f</SLM:priority>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-eye3">
+    <SLM:depend state="stateless">bw-callmux</SLM:depend>
+    <SLM:depend>bw-ham</SLM:depend>
+    <SLM:command>/system/bin/bw-eye</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -b 3 -m /system/share/bedwatch/models -p 22</SLM:args>
+    <SLM:user>1202:521</SLM:user>
+    <SLM:type>bw_eye_t</SLM:type>
+    <SLM:priority>22f</SLM:priority>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-eye4">
+    <SLM:depend state="stateless">bw-callmux</SLM:depend>
+    <SLM:depend>bw-ham</SLM:depend>
+    <SLM:command>/system/bin/bw-eye</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -b 4 -m /system/share/bedwatch/models -p 22</SLM:args>
+    <SLM:user>1202:521</SLM:user>
+    <SLM:type>bw_eye_t</SLM:type>
+    <SLM:priority>22f</SLM:priority>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="bw-board">
+    <SLM:depend state="stateless">bw-callmux</SLM:depend>
+    <SLM:command>/system/bin/bw-board</SLM:command>
+    <SLM:args>-w /system/etc/bedwatch/ward.conf -f /system/share/bedwatch/fonts</SLM:args>
+    <SLM:user>1203:1200</SLM:user>
+    <SLM:type>bw_board_t</SLM:type>
+    <SLM:priority>21r</SLM:priority>
+    <SLM:repair>restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:module name="bedwatch">
+    <SLM:member>bw-*</SLM:member>
+  </SLM:module>

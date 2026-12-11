@@ -1,0 +1,14 @@
+$ tools/qemu/vm/ward-put.sh out/codelab/camwatch out/codelab/bed.mov $QNX_TARGET/x86_64/usr/sbin/ham docs/codelab/sensor_codelab.conf docs/codelab/camwatch.slm.xml
+(copied to ~qnxuser)
+$ tools/qemu/vm/rsu.sh < docs/codelab/guest/4-install.sh
+/data/codelab:
+total 390
+-rwxr-xr-x  1 qnxuser qnxuser  83000 2026-12-10 23:40 camwatch
+-rw-r--r--  1 qnxuser qnxuser    492 2026-12-10 23:40 camwatch.slm.xml
+-rwxr-xr-x  1 qnxuser qnxuser 116056 2026-12-10 23:40 ham
+-rw-r--r--  1 qnxuser qnxuser    595 2026-12-10 23:40 sensor_codelab.conf
+
+/data/share/sensor:
+total 448204
+-rw-r--r--  1 521 sensor 137319733 2026-12-10 23:40 codelab-bed.mov
+-rw-r--r--  1 521 sensor  92161088 2026-09-02 20:52 simulator_camera.mov

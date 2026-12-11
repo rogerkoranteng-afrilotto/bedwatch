@@ -1,0 +1,7 @@
+# Small QNX6 filesystem for the storage-seal check on the QEMU target
+# (tools/qemu/qsti_seal_check.sh). devb-loopback serves it in type qnx6fs_t.
+[num_sectors=4096]
+[uid=1202 gid=521 dperms=0775 type=dir] incoming
+[uid=0 gid=0 perms=0644] README = {
+bedwatch storage-seal check volume
+}

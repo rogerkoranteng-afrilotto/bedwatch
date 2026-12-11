@@ -1,0 +1,3 @@
+note: Bay A bed 1 is paused for care from the board: one minute. After that, nobody touches anything.
+root: sh /data/bedwatch/qsti_pause_bed.sh 1 1 /tmp/bw-pause | cut -c8-19,62-
+root: grep -E 'bed  1' /tmp/bw-pause/status-after.txt

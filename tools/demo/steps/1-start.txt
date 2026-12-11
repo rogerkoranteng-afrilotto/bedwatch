@@ -1,0 +1,19 @@
+note: QNX 8.0 quick-start image, QEMU x86_64, booted with procnto -P 20 (logins capped below 20)
+user: uname -a
+root: pidin -p 1 arg
+note: out of the box, this image makes qnxuser a passwordless root
+user: id; sudo -n id
+note: the camera service plays four real ward clips as Sensor Framework file cameras, at 30r
+root: sh /data/bedwatch/qsti_sensor.sh
+note: lock the image down, push bedwatch's security policy, start the ward under its own SLM instance
+root: sh /data/bedwatch/qsti_start_ward.sh && echo ward started
+bg-root: sh /data/bedwatch/qsti_board.sh >/tmp/board.out 2>&1
+wait: 8
+note: every process in its own secpol type and uid; the eyes have sealed themselves
+root: pidin -F '%a %N %p %U' | grep -E 'bw-|ham' | sort -u | awk '{n=$2; sub(".*/","",n); print $1, n, $3, "uid " $4}'
+root: pidin -f a_n | grep -E 'bw_' | awk '{print $2}' | sort | uniq -c
+root: slog2info | grep 'sealed (pid' | cut -c8-19,62-
+note: a sealed eye cannot open storage; an unsealed one could
+root: sh /data/bedwatch/qsti_seal_check.sh 2>&1 | grep 'vault\]'
+wait: 2
+root: cat /dev/nursecall/status; for b in 1 2 3 4; do printf "line %d=%s  " $b "$(cat /dev/bw-contacts/$b)"; done; echo
